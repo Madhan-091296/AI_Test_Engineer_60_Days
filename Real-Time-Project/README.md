@@ -67,3 +67,28 @@ In the [60-day course](../Day-wise%20Notes/README.md):
 | admin@shopeasy.test | Admin@123 | Admin |
 
 Automated tests do not use these customers: each test registers its own, so tests never get in each other's way.
+
+## Planned improvements
+
+Three additions that would make the project feel even more like a first job. Each one is also a good team task.
+
+### 1. Run the CI pipeline on every push
+
+Today the pipeline lives in [ci/github-actions.yml](ci/github-actions.yml) and you copy it into your own repository. Moving it to `.github/workflows/shopeasy-tests.yml` at the root of the course repository would make it run on every push and pull request. Students would then see a real green or red build on each pull request, and learn to read a failed CI run, download its reports and open its Playwright traces.
+
+### 2. A backlog of first-day tickets
+
+At work you get tickets, not answers. A `docs/backlog.md` with cards written like Jira tickets would give students work to pick up, with a requirement ID, acceptance criteria and a definition of done. Some starting cards, taken from gaps in the [traceability matrix](docs/traceability.md):
+
+| Ticket | Task |
+| --- | --- |
+| QA-101 | Add API tests for REQ-ORD-01 (order history): today it is covered only through the UI |
+| QA-102 | Add API tests for REQ-PROF-01 (profile photo upload rules) |
+| QA-103 | Add an API test for REQ-CAT-06: what the product list returns when the server fails |
+| QA-104 | REQ-ADMIN-02 has one API test: cover every allowed and refused status change |
+| QA-105 | Pick a failing test from [broken_examples](shopeasy-playwright-framework/broken_examples/), find the cause from its trace, and fix it without adding a retry or a sleep |
+| QA-106 | Run the full suite in Firefox and WebKit and report any differences |
+
+### 3. A sample test summary report
+
+The [sprint guide](docs/sprint-guide.md) asks each team for a one-page test summary report at the end of Days 55-57, but there is no example to follow. A filled-in `docs/test-summary-report.md` would show the expected level of detail: requirements covered, results (passed, failed, blocked), bugs by severity, open risks, and a release recommendation with reasons. A good source is a run of the suite in [bugs mode](docs/bugs-mode.md).
