@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="328" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Testing normal software vs testing AI</text>
+<rect x="40.0" y="66.0" width="380.0" height="238.0" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<rect x="40" y="66" width="380" height="50" rx="14" fill="#2F6FE4"/>
+<rect x="40" y="96" width="380" height="20" fill="#2F6FE4"/>
+<text x="230.0" y="99.0" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">🧮  Normal software</text>
+<circle cx="60" cy="137" r="4.5" fill="#2F6FE4"/>
+<text x="74.0" y="142.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Exact expected output</text>
+<circle cx="60" cy="166" r="4.5" fill="#2F6FE4"/>
+<text x="74.0" y="171.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">One run proves it</text>
+<circle cx="60" cy="195" r="4.5" fill="#2F6FE4"/>
+<text x="74.0" y="200.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Pass or fail</text>
+<circle cx="60" cy="224" r="4.5" fill="#2F6FE4"/>
+<text x="74.0" y="229.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Bugs reproduce every time</text>
+<circle cx="60" cy="253" r="4.5" fill="#2F6FE4"/>
+<text x="74.0" y="258.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Only code changes break it</text>
+<rect x="480.0" y="66.0" width="380.0" height="238.0" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<rect x="480" y="66" width="380" height="50" rx="14" fill="#D63F8C"/>
+<rect x="480" y="96" width="380" height="20" fill="#D63F8C"/>
+<text x="670.0" y="99.0" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">🤖  AI features</text>
+<circle cx="500" cy="137" r="4.5" fill="#D63F8C"/>
+<text x="514.0" y="142.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Criteria: must say 14 days, never 30</text>
+<circle cx="500" cy="166" r="4.5" fill="#D63F8C"/>
+<text x="514.0" y="171.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Many runs, report a RATE</text>
+<circle cx="500" cy="195" r="4.5" fill="#D63F8C"/>
+<text x="514.0" y="200.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Scores with thresholds</text>
+<circle cx="500" cy="224" r="4.5" fill="#D63F8C"/>
+<text x="514.0" y="229.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Failures can be intermittent</text>
+<circle cx="500" cy="253" r="4.5" fill="#D63F8C"/>
+<text x="514.0" y="258.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Prompt, model and data changes break it</text>
+<text x="514.0" y="277.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">too</text>
+<circle cx="450.0" cy="185.0" r="28" fill="#1F2937"/>
+<text x="450.0" y="191.0" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">VS</text>
+</svg>

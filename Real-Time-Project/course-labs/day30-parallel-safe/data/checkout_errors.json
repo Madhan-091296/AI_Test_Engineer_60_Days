@@ -1,0 +1,5 @@
+[
+  {"case": "bad_phone", "field": "phone", "value": "5876543210", "message": "Enter a 10-digit mobile number starting with 6, 7, 8 or 9."},
+  {"case": "pin_starts_with_0", "field": "pin", "value": "060001", "message": "PIN code must be 6 digits and cannot start with 0."},
+  {"case": "short_address", "field": "address", "value": "12", "message": "Address must be 5 to 200 characters."}
+]

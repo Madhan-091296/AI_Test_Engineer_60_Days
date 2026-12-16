@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="538" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">A Scrum sprint (1 to 4 weeks)</text>
+<text x="450.0" y="276.0" font-size="16" font-weight="bold" fill="#4B5563" text-anchor="middle">Testing happens inside</text>
+<text x="450.0" y="296.8" font-size="16" font-weight="bold" fill="#4B5563" text-anchor="middle">the sprint</text>
+<line x1="544.0" y1="150.7" x2="633.0" y2="187.3" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="641.3,190.8 628.9,192.1 633.4,181.0" fill="#64748B"/>
+<line x1="698.8" y1="293.2" x2="667.4" y2="348.0" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="662.9,355.8 663.2,343.3 673.6,349.2" fill="#64748B"/>
+<line x1="532.3" y1="419.5" x2="376.7" y2="419.5" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="367.7,419.5 378.7,413.5 378.7,425.5" fill="#64748B"/>
+<line x1="237.1" y1="355.8" x2="205.7" y2="301.0" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="201.2,293.2 211.9,299.8 201.5,305.7" fill="#64748B"/>
+<line x1="258.7" y1="190.8" x2="347.7" y2="154.1" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="356.0,150.7 348.1,160.4 343.5,149.3" fill="#64748B"/>
+<rect x="362.0" y="54.2" width="176.0" height="115.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="450.0" y="92.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📋</text>
+<text x="450.0" y="116.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Sprint planning</text>
+<text x="450.0" y="137.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Estimate test effort</text>
+<rect x="647.3" y="171.7" width="176.0" height="115.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="735.3" y="209.7" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🗣️</text>
+<text x="735.3" y="233.7" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Daily stand-up</text>
+<text x="735.3" y="255.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Tested, next, blockers</text>
+<rect x="538.3" y="361.8" width="176.0" height="115.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="626.3" y="399.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧪</text>
+<text x="626.3" y="423.8" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Build and test</text>
+<text x="626.3" y="445.3" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Test stories as they</text>
+<text x="626.3" y="461.3" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">are ready</text>
+<rect x="185.7" y="361.8" width="176.0" height="115.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="273.7" y="399.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎬</text>
+<text x="273.7" y="423.8" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Sprint review</text>
+<text x="273.7" y="445.3" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Demo working features</text>
+<rect x="76.7" y="171.7" width="176.0" height="115.5" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="164.7" y="209.7" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔄</text>
+<text x="164.7" y="233.7" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Retrospective</text>
+<text x="164.7" y="255.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Improve how we work</text>
+</svg>

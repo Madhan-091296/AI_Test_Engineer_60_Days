@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Help assistant</title><link rel="stylesheet" href="/static/style.css"></head>
+<body class="widget">
+  <h2>Help assistant</h2>
+  <form id="ask-form"><label for="question">Your question</label><input id="question" autocomplete="off"><button type="submit">Ask</button></form>
+  <p id="answer" role="status" data-testid="widget-answer">Ask me about delivery, returns, coupons or payments.</p>
+  <script>
+    const answers = {
+      delivery: "Standard delivery is free (3 to 5 business days). Express costs Rs 149 (1 to 2 business days).",
+      return: "You can return items within 14 days of delivery, except Final Sale items.",
+      coupon: "FIRST10 gives 10 percent off your first order, up to Rs 200.",
+      pay: "We accept UPI, cards and net banking. Cash on delivery is for orders under Rs 5,000."
+    };
+    document.getElementById("ask-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = document.getElementById("question").value.toLowerCase();
+      const key = Object.keys(answers).find((k) => q.includes(k));
+      document.getElementById("answer").textContent = key ? answers[key] : "Sorry, I can only answer questions about delivery, returns, coupons and payments.";
+    });
+  </script>
+</body></html>

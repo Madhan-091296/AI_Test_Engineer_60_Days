@@ -1,0 +1,16 @@
+{
+  "name": "playwright-test-agents-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Day 33: Playwright Test Agents (planner, generator, healer) on Sauce Demo",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "init-agents:claude": "playwright init-agents --loop=claude",
+    "init-agents:vscode": "playwright init-agents --loop=vscode"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "^22.0.0"
+  }
+}

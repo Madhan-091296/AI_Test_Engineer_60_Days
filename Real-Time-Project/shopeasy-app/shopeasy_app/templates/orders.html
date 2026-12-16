@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}My orders{% endblock %}{% block page %}orders{% endblock %}
+{% block content %}
+<h1>{% if user.role == "admin" %}All orders{% else %}My orders{% endif %}</h1>
+{% if orders %}
+<p><a href="/orders/export.csv" download data-testid="export-orders">Download orders (CSV)</a></p>
+<table data-testid="orders-table">
+  <thead><tr><th scope="col">Order</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Total</th></tr></thead>
+  <tbody>
+  {% for o in orders %}
+    <tr><td><a href="/orders/{{ o.number }}">{{ o.number }}</a></td><td>{{ o.created_at[:10] }}</td>
+        <td data-testid="order-status">{{ o.status }}</td><td>Rs {{ "{:,.2f}".format(o.total) }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}<p class="card" data-testid="no-orders">You have not placed any orders yet. <a href="/products">Start shopping</a></p>{% endif %}
+{% endblock %}

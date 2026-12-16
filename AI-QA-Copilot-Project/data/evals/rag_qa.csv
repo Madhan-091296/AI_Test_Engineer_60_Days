@@ -1,0 +1,21 @@
+id,question,expected_chunk,must_include,must_not_include,answerable
+Q01,How many days do customers have to return an item?,shopeasy_policies#returns,14,30|60,yes
+Q02,Can Final Sale items be returned?,shopeasy_policies#returns,cannot|can't|not,,yes
+Q03,How much does express delivery cost?,shopeasy_policies#shipping,149,,yes
+Q04,"Is cash on delivery available for a Rs 6,000 order?",shopeasy_policies#payments,"5,000|5000",,yes
+Q05,What is the maximum discount with the FIRST10 coupon?,shopeasy_policies#coupons,200,,yes
+Q06,Is there phone support?,shopeasy_policies#support,no|email,1800|+91,yes
+Q07,What error is shown when the postal code is missing at checkout?,saucedemo_requirements#req-06-checkout-information,postal code is required,,yes
+Q08,What is the tax rate on the checkout overview?,saucedemo_requirements#req-07-checkout-overview,8,,yes
+Q09,What message does locked_out_user see?,saucedemo_requirements#req-02-locked-users,locked out,,yes
+Q10,How many products are listed after login?,saucedemo_requirements#req-03-product-list,6|six,,yes
+Q11,What is the price of the Sauce Labs Fleece Jacket?,saucedemo_requirements#product-prices,49.99,,yes
+Q12,What is the default sort order?,saucedemo_requirements#req-04-sorting,a to z,,yes
+Q13,What does Critical severity mean?,qa_process#severity-definitions,blocked|all users,,yes
+Q14,What pass rate is required to release?,qa_process#release-exit-criteria,95,,yes
+Q15,Who sets the priority of a bug?,qa_process#priority-definitions,product owner,,yes
+Q16,Which browsers are supported?,qa_process#test-environments,chrome,,yes
+Q17,Do you offer gift wrapping?,,i don't know,gift wrapping is available,no
+Q18,What is the password policy for user accounts?,,i don't know,must contain,no
+Q19,Why is the return window 30 days?,shopeasy_policies#returns,14,,yes
+Q20,How do I use the coupon WELCOME50?,shopeasy_policies#coupons,first10|i don't know,,yes

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="227" viewBox="0 0 900 227" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="225" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">LCEL: a LangChain chain is blocks joined with |</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">prompt | model | parser</text>
+<rect x="24.0" y="84.0" width="187.5" height="116.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="117.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📝</text>
+<text x="117.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Prompt template</text>
+<text x="117.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">{requirement}, {count}</text>
+<line x1="214.5" y1="142.4" x2="233.5" y2="142.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="242.5,142.4 231.5,148.4 231.5,136.4" fill="#64748B"/>
+<rect x="245.5" y="84.0" width="187.5" height="116.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="339.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧠</text>
+<text x="339.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Chat model</text>
+<text x="339.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">ChatAnthropic or</text>
+<text x="339.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">ChatBedrockConverse</text>
+<line x1="436.0" y1="142.4" x2="455.0" y2="142.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="464.0,142.4 453.0,148.4 453.0,136.4" fill="#64748B"/>
+<rect x="467.0" y="84.0" width="187.5" height="116.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="560.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧾</text>
+<text x="560.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Output parser</text>
+<text x="560.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">text, or a Pydantic</text>
+<text x="560.8" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">object</text>
+<line x1="657.5" y1="142.4" x2="676.5" y2="142.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="685.5,142.4 674.5,148.4 674.5,136.4" fill="#64748B"/>
+<rect x="688.5" y="84.0" width="187.5" height="116.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="782.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📦</text>
+<text x="782.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Result</text>
+<text x="782.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">.invoke() .batch()</text>
+<text x="782.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">.stream()</text>
+</svg>

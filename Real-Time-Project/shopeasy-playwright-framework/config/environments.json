@@ -1,0 +1,5 @@
+{
+  "local": {"base_url": null, "start_app": true, "description": "The framework starts its own ShopEasy per test worker"},
+  "dev":   {"base_url": "http://127.0.0.1:8000", "start_app": false, "description": "ShopEasy you started yourself"},
+  "qa":    {"base_url": "https://qa.shopeasy.example", "start_app": false, "description": "Example of a shared test environment"}
+}

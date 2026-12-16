@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Products{% endblock %}{% block page %}products{% endblock %}
+{% block content %}
+<h1>Products</h1>
+<form id="filters" class="filters" role="search">
+  <div><label for="q">Search products</label><input id="q" name="q" type="search" placeholder="Search by name"></div>
+  <div><label for="category">Category</label>
+    <select id="category" name="category"><option value="">All categories</option>
+      {% for c in categories %}<option value="{{ c }}">{{ c }}</option>{% endfor %}</select></div>
+  <div><label for="sort">Sort by</label>
+    <select id="sort" name="sort">
+      <option value="name_asc">Name (A to Z)</option><option value="name_desc">Name (Z to A)</option>
+      <option value="price_asc">Price (low to high)</option><option value="price_desc">Price (high to low)</option>
+    </select></div>
+  <button type="submit">Search</button>
+</form>
+<p id="result-count" data-testid="result-count" aria-live="polite"></p>
+<div id="loading" class="spinner" role="status" data-testid="loading" hidden>Loading products...</div>
+<div id="load-error" class="notice error" role="alert" data-testid="load-error" hidden>
+  We could not load products. <button type="button" id="retry">Try again</button>
+</div>
+<p id="empty" class="notice" data-testid="empty-state" hidden>No products match your search.</p>
+<ul id="product-list" class="product-grid" aria-label="Product list"></ul>
+<nav id="pagination" class="pagination" aria-label="Pagination" hidden>
+  <button type="button" id="prev-page">Previous</button>
+  <span id="page-info" data-testid="page-info"></span>
+  <button type="button" id="next-page">Next</button>
+</nav>
+{% endblock %}

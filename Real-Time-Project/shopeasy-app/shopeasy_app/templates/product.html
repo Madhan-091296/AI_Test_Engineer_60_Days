@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ product.name }}{% endblock %}{% block page %}product{% endblock %}
+{% block content %}
+<article class="card product-detail" data-product-id="{{ product.id }}">
+  <p><a href="/products">&larr; Back to products</a></p>
+  <h1 data-testid="product-name">{{ product.name }}</h1>
+  <p class="price" data-testid="product-price">Rs {{ "{:,.2f}".format(product.price) }}</p>
+  <p class="muted">{{ product.category }}{% if product.final_sale %} · <span class="tag" data-testid="final-sale">Final Sale: no returns</span>{% endif %}</p>
+  <p>{{ product.description }}</p>
+  {% if product.in_stock %}
+    <p data-testid="stock">{% if product.stock <= 5 %}Only {{ product.stock }} left{% else %}In stock{% endif %}</p>
+    <div class="add-row">
+      <label for="quantity">Quantity</label>
+      <input id="quantity" type="number" min="1" max="10" value="1">
+      <button type="button" class="primary" id="add-to-cart">Add to cart</button>
+    </div>
+  {% else %}
+    <p data-testid="stock" class="out">Out of stock</p>
+    <button type="button" class="primary" disabled>Add to cart</button>
+  {% endif %}
+</article>
+<section class="card" aria-labelledby="reviews-title">
+  <h2 id="reviews-title">Reviews</h2>
+  <p data-testid="rating">{% if product.rating %}{{ product.rating }} out of 5 ({{ product.reviews|length }} reviews){% else %}No reviews yet{% endif %}</p>
+  <ul class="reviews" data-testid="review-list">
+    {% for r in product.reviews %}<li><strong>{{ r.rating }}/5</strong> {{ r.comment }} <span class="muted">by {{ r.author }}</span></li>{% endfor %}
+  </ul>
+  {% if user %}
+  <form id="review-form" novalidate>
+    <h3>Write a review</h3>
+    <label for="rating">Rating</label>
+    <select id="rating"><option value="">Choose</option>{% for n in [5,4,3,2,1] %}<option value="{{ n }}">{{ n }}</option>{% endfor %}</select>
+    <label for="comment">Comment</label>
+    <textarea id="comment" rows="3"></textarea>
+    <p id="review-message" role="alert" data-testid="review-message"></p>
+    <button type="submit">Submit review</button>
+  </form>
+  {% else %}<p><a href="/login?next=/products/{{ product.id }}">Log in</a> to write a review.</p>{% endif %}
+</section>
+{% endblock %}

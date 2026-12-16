@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="318" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">What can go into an AI tool?</text>
+<rect x="40.0" y="66.0" width="380.0" height="228.0" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<rect x="40" y="66" width="380" height="50" rx="14" fill="#DC3B3B"/>
+<rect x="40" y="96" width="380" height="20" fill="#DC3B3B"/>
+<text x="230.0" y="99.0" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">⛔  Never paste</text>
+<circle cx="60" cy="137" r="4.5" fill="#DC3B3B"/>
+<text x="74.0" y="142.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Real customer names, phones, emails,</text>
+<text x="74.0" y="161.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Aadhaar, PAN, cards</text>
+<circle cx="60" cy="185" r="4.5" fill="#DC3B3B"/>
+<text x="74.0" y="190.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Passwords, API keys, tokens</text>
+<circle cx="60" cy="214" r="4.5" fill="#DC3B3B"/>
+<text x="74.0" y="219.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Unapproved source code or documents</text>
+<circle cx="60" cy="243" r="4.5" fill="#DC3B3B"/>
+<text x="74.0" y="248.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Security findings, contracts, unreleased</text>
+<text x="74.0" y="267.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">plans</text>
+<rect x="480.0" y="66.0" width="380.0" height="228.0" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<rect x="480" y="66" width="380" height="50" rx="14" fill="#1E9E5A"/>
+<rect x="480" y="96" width="380" height="20" fill="#1E9E5A"/>
+<text x="670.0" y="99.0" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✅  Safe instead</text>
+<circle cx="500" cy="137" r="4.5" fill="#1E9E5A"/>
+<text x="514.0" y="142.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Use company-approved AI tools</text>
+<circle cx="500" cy="166" r="4.5" fill="#1E9E5A"/>
+<text x="514.0" y="171.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Mask: 'Customer A, 9000000001'</text>
+<circle cx="500" cy="195" r="4.5" fill="#1E9E5A"/>
+<text x="514.0" y="200.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Generate fake (synthetic) data</text>
+<circle cx="500" cy="224" r="4.5" fill="#1E9E5A"/>
+<text x="514.0" y="229.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Describe the structure, not the real</text>
+<text x="514.0" y="248.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">values</text>
+<circle cx="450.0" cy="180.0" r="28" fill="#1F2937"/>
+<text x="450.0" y="186.0" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">VS</text>
+</svg>

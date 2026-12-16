@@ -1,0 +1,26 @@
+# Day 54: the app and the tests in separate containers, like a real test environment.
+#   docker compose -f docker/compose.yaml up --build --abort-on-container-exit
+services:
+  shopeasy:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    working_dir: /work/shopeasy-app
+    command: ["python", "-m", "shopeasy_app", "--reset", "--port", "8000"]
+    environment:
+      SHOPEASY_HOST: 0.0.0.0                   # listen to other containers, not only to itself
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 2s
+      retries: 15
+  tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    depends_on:
+      shopeasy:
+        condition: service_healthy
+    environment:
+      TEST_ENV: dev
+      BASE_URL: http://shopeasy:8000           # the app's container name is its address
+    command: ["pytest", "-m", "smoke and not visual", "-p", "no:xdist"]

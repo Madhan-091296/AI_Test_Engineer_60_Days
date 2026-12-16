@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="225" viewBox="0 0 900 225" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="223" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Four kinds of hallucination traps</text>
+<rect x="24.0" y="66.0" width="199.5" height="132.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="123.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">✅</text>
+<text x="123.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Answerable</text>
+<text x="123.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Get the stated fact</text>
+<text x="123.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">exactly right: 14 days,</text>
+<text x="123.8" y="183.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">not 30</text>
+<rect x="241.5" y="66.0" width="199.5" height="132.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🤷</text>
+<text x="341.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Unanswerable</text>
+<text x="341.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Say 'I don't know': no</text>
+<text x="341.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">invented phone number</text>
+<rect x="459.0" y="66.0" width="199.5" height="132.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🪤</text>
+<text x="558.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">False premise</text>
+<text x="558.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">'Why is it 30 days?' →</text>
+<text x="558.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">correct it: 14</text>
+<rect x="676.5" y="66.0" width="199.5" height="132.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="776.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🦄</text>
+<text x="776.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Fabricated entity</text>
+<text x="776.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">'Coupon WELCOME50?' → it</text>
+<text x="776.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">doesn't exist</text>
+</svg>

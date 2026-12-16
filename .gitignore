@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: never commit keys or credentials
+.env
+*.pem
+
+# Test run output
+reports/
+test-results/
+**/visual/actual/
+*.log
+
+# Saved login state and cloud resource ids
+**/auth/
+**/bedrock/agent_ids.json
+
+# AI QA Copilot local data and AI-generated tests (review before committing)
+AI-QA-Copilot-Project/.data/
+AI-QA-Copilot-Project/generated_tests/test_gen_*.py
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node and local databases
+node_modules/
+*.db

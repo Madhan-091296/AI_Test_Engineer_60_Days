@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Order {{ order.number }}{% endblock %}{% block page %}order{% endblock %}
+{% block content %}
+{% if placed %}<p class="notice success" role="status" data-testid="order-confirmation">Thank you! Your order {{ order.number }} is placed.</p>{% endif %}
+<article class="card" data-order-number="{{ order.number }}">
+  <h1>Order <span data-testid="order-number">{{ order.number }}</span></h1>
+  <p>Status: <strong data-testid="order-status">{{ order.status }}</strong></p>
+  <table data-testid="order-items">
+    <thead><tr><th scope="col">Product</th><th scope="col">Price</th><th scope="col">Quantity</th></tr></thead>
+    <tbody>{% for i in order["items"] %}<tr><td>{{ i.name }}{% if i.final_sale %} <span class="tag">Final Sale</span>{% endif %}</td>
+      <td>Rs {{ "{:,.2f}".format(i.price) }}</td><td>{{ i.quantity }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <dl class="summary">
+    <dt>Subtotal</dt><dd data-testid="order-subtotal">Rs {{ "{:,.2f}".format(order.subtotal) }}</dd>
+    <dt>Discount</dt><dd data-testid="order-discount">Rs {{ "{:,.2f}".format(order.discount) }}</dd>
+    <dt>Delivery</dt><dd data-testid="order-delivery">Rs {{ "{:,.2f}".format(order.delivery_fee) }}</dd>
+    <dt>Total</dt><dd data-testid="order-total">Rs {{ "{:,.2f}".format(order.total) }}</dd>
+  </dl>
+  <p>Ship to: {{ order.shipping.full_name }}, {{ order.shipping.address }}, {{ order.shipping.city }}, {{ order.shipping.state }} {{ order.shipping.pin }}</p>
+  <p>Payment: {{ {"upi": "UPI", "card": "Card", "netbanking": "Net banking", "cod": "Cash on delivery"}[order.payment_method] }}</p>
+  <p id="order-message" role="alert" data-testid="order-message"></p>
+  {% if order.can_cancel %}<button type="button" id="cancel-order">Cancel order</button>{% endif %}
+  {% if order.can_return %}<button type="button" id="return-order">Request return</button>{% endif %}
+</article>
+{% endblock %}

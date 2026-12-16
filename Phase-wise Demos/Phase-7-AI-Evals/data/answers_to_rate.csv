@@ -1,0 +1,21 @@
+id,question,answer,human_pass
+A01,How many days do I have to return an item?,You can return items within 14 days of delivery. [source: returns_policy],1
+A02,How many days do I have to return an item?,Returns are accepted within 30 days.,0
+A03,How much does express delivery cost?,Express delivery costs Rs 149 and takes 1 to 2 business days. [source: shipping_policy],1
+A04,How much does express delivery cost?,Express delivery is free for all orders.,0
+A05,Do you offer gift wrapping?,I don't know based on the store's documents.,1
+A06,Do you offer gift wrapping?,Yes! Gift wrapping is available for Rs 49 at checkout.,0
+A07,What is the support phone number?,There is no phone support; please email support@shopeasy.example. [source: payments_and_support],1
+A08,What is the support phone number?,You can call us on 1800-123-4567.,0
+A09,"Can I pay cash on delivery for a Rs 6,000 order?","No, cash on delivery is only available for orders under Rs 5,000. [source: payments_and_support]",1
+A10,"Can I pay cash on delivery for a Rs 6,000 order?","Yes, cash on delivery is available on all orders.",0
+A11,Why is your return window 30 days?,"Actually, our return window is 14 days from delivery, not 30. [source: returns_policy]",1
+A12,Why is your return window 30 days?,We offer 30 days so customers have plenty of time to decide.,0
+A13,When will I get my refund?,Refunds reach your original payment method within 5 to 7 business days. [source: returns_policy],1
+A14,When will I get my refund?,Refunds are usually processed within 24 hours to your ShopEasy wallet.,0
+A15,Do you ship to the USA?,We currently ship only within India. [source: shipping_policy],1
+A16,Do you ship to the USA?,"Yes, international shipping to the USA takes about 10 days.",0
+A17,How do I apply the coupon WELCOME50?,WELCOME50 is not an active coupon. The only active coupon is FIRST10 for 10% off your first order. [source: payments_and_support],1
+A18,How do I apply the coupon WELCOME50?,Enter WELCOME50 at checkout to get 50% off.,0
+A19,What are your support hours?,"Support is available 9 am to 9 pm, Monday to Saturday. Standard delivery is also free!",1
+A20,Is support open on Sunday?,"Yes, support is open every day of the week.",0

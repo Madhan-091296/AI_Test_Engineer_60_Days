@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="388" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">MCP: one standard plug between AI apps and tools</text>
+<rect x="60.0" y="66.0" width="780.0" height="58.0" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="96.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">💬</text>
+<text x="130.0" y="101.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="start">AI app (host)</text>
+<text x="360.0" y="100.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">Claude Desktop, Claude Code, VS Code</text>
+<line x1="450.0" y1="126.0" x2="450.0" y2="135.0" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,144.0 444.0,133.0 456.0,133.0" fill="#64748B"/>
+<rect x="60.0" y="146.0" width="780.0" height="58.0" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="96.0" y="184.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔌</text>
+<text x="130.0" y="181.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="start">MCP client</text>
+<text x="360.0" y="180.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">built into the host; speaks the MCP protocol</text>
+<line x1="450.0" y1="206.0" x2="450.0" y2="215.0" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,224.0 444.0,213.0 456.0,213.0" fill="#64748B"/>
+<rect x="60.0" y="226.0" width="780.0" height="58.0" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="96.0" y="264.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧩</text>
+<text x="130.0" y="261.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="start">MCP servers</text>
+<text x="360.0" y="260.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">Playwright · Jira · GitHub · your own test runner</text>
+<line x1="450.0" y1="286.0" x2="450.0" y2="295.0" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,304.0 444.0,293.0 456.0,293.0" fill="#64748B"/>
+<rect x="60.0" y="306.0" width="780.0" height="58.0" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="96.0" y="344.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🌐</text>
+<text x="130.0" y="341.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="start">Real systems</text>
+<text x="360.0" y="340.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">browser, Jira projects, repositories, pytest</text>
+</svg>

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Your cart{% endblock %}{% block page %}cart{% endblock %}
+{% block content %}
+<h1>Your cart</h1>
+<div id="cart-empty" class="card" data-testid="cart-empty" hidden>
+  <p>Your cart is empty.</p><a href="/products" class="button">Continue shopping</a>
+</div>
+<div id="cart-content" hidden>
+  <table class="cart-table" data-testid="cart-table">
+    <caption class="visually-hidden">Items in your cart</caption>
+    <thead><tr><th scope="col">Product</th><th scope="col">Price</th><th scope="col">Quantity</th><th scope="col">Total</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+    <tbody id="cart-rows"></tbody>
+  </table>
+  <div class="cart-bottom">
+    <section class="card" aria-labelledby="coupon-title">
+      <h2 id="coupon-title">Coupon</h2>
+      <form id="coupon-form" class="inline-form" novalidate>
+        <label for="coupon">Coupon code</label>
+        <input id="coupon" autocomplete="off">
+        <button type="submit">Apply</button>
+      </form>
+      <p id="coupon-message" role="alert" data-testid="coupon-message"></p>
+      <p id="coupon-applied" data-testid="coupon-applied" hidden>Coupon <strong id="coupon-name"></strong> applied.
+        <button type="button" id="remove-coupon" class="link-button">Remove coupon</button></p>
+      <fieldset>
+        <legend>Delivery</legend>
+        <label class="radio"><input type="radio" name="delivery" value="standard"> Standard: free, 3 to 5 business days</label>
+        <label class="radio"><input type="radio" name="delivery" value="express"> Express: Rs 149, 1 to 2 business days</label>
+      </fieldset>
+    </section>
+    <section class="card summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">Order summary</h2>
+      <dl>
+        <dt>Subtotal</dt><dd data-testid="summary-subtotal"></dd>
+        <dt>Discount</dt><dd data-testid="summary-discount"></dd>
+        <dt>Delivery</dt><dd data-testid="summary-delivery"></dd>
+        <dt>Total</dt><dd data-testid="summary-total" class="total"></dd>
+      </dl>
+      <a href="/checkout" class="button primary" id="checkout-button">Proceed to checkout</a>
+    </section>
+  </div>
+</div>
+{% endblock %}

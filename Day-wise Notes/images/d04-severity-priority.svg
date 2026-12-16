@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="454" viewBox="0 0 900 454" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="452" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Severity vs priority</text>
+<rect x="150.0" y="72.0" width="330.0" height="150.0" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="315.0" y="112.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">High severity, low priority</text>
+<text x="315.0" y="144.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="middle">App crashes when a cart has 500 items:</text>
+<text x="315.0" y="162.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="middle">almost nobody does it</text>
+<rect x="492.0" y="72.0" width="330.0" height="150.0" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="657.0" y="112.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">High severity, high priority</text>
+<text x="657.0" y="144.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Checkout crashes for every user: fix NOW</text>
+<rect x="150.0" y="234.0" width="330.0" height="150.0" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="315.0" y="274.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">Low severity, low priority</text>
+<text x="315.0" y="306.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Typo in an old admin help page</text>
+<rect x="492.0" y="234.0" width="330.0" height="150.0" rx="14" fill="#FFF8C5" stroke="#B59400" stroke-width="2"/>
+<text x="657.0" y="274.0" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">Low severity, high priority</text>
+<text x="657.0" y="306.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Company name misspelled on the home page</text>
+<line x1="120.0" y1="384.0" x2="120.0" y2="81.0" stroke="#1F2937" stroke-width="2.5"/>
+<polygon points="120.0,72.0 126.0,83.0 114.0,83.0" fill="#1F2937"/>
+<text x="104" y="228" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle" transform="rotate(-90 104 228)">Severity (how bad) →</text>
+<line x1="150.0" y1="410.0" x2="813.0" y2="410.0" stroke="#1F2937" stroke-width="2.5"/>
+<polygon points="822.0,410.0 811.0,416.0 811.0,404.0" fill="#1F2937"/>
+<text x="486.0" y="434.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Priority (how soon to fix) →</text>
+</svg>

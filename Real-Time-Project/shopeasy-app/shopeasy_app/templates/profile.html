@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Profile{% endblock %}{% block page %}profile{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>Profile</h1>
+  <p data-testid="profile-name">{{ user.name }}</p>
+  <p data-testid="profile-email">{{ user.email }}</p>
+  {% if user.avatar %}<img src="/uploads/{{ user.avatar }}" alt="Profile photo of {{ user.name }}" class="avatar" data-testid="avatar">{% endif %}
+  {% if saved %}<p class="notice success" role="status" data-testid="upload-message">Profile photo updated.</p>{% endif %}
+  {% if error %}<p class="notice error" role="alert" data-testid="upload-message">{{ error }}</p>{% endif %}
+  <form method="post" action="/profile/avatar" enctype="multipart/form-data">
+    <label for="avatar">Profile photo (PNG or JPG, up to 1 MB)</label>
+    <input id="avatar" name="avatar" type="file" accept="image/png,image/jpeg">
+    <button type="submit">Upload</button>
+  </form>
+</section>
+{% endblock %}

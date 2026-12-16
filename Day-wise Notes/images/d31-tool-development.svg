@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="243" viewBox="0 0 900 243" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="241" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">One tool definition, every platform</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">Write the contract once; generate every schema from it so they cannot drift</text>
+<rect x="24.0" y="84.0" width="143.2" height="132.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="95.6" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📜</text>
+<text x="95.6" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Input model</text>
+<text x="95.6" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">pydantic: types,</text>
+<text x="95.6" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">enums, limits</text>
+<line x1="170.2" y1="150.4" x2="189.2" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="198.2,150.4 187.2,156.4 187.2,144.4" fill="#64748B"/>
+<rect x="201.2" y="84.0" width="143.2" height="132.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="272.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📝</text>
+<text x="272.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Description</text>
+<text x="272.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">when to use it,</text>
+<text x="272.8" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">what it returns</text>
+<line x1="347.4" y1="150.4" x2="366.4" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="375.4,150.4 364.4,156.4 364.4,144.4" fill="#64748B"/>
+<rect x="378.4" y="84.0" width="143.2" height="132.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⚙️</text>
+<text x="450.0" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">run_tool()</text>
+<text x="450.0" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">validate, run,</text>
+<text x="450.0" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">bound output,</text>
+<text x="450.0" y="201.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">never raise</text>
+<line x1="524.6" y1="150.4" x2="543.6" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="552.6,150.4 541.6,156.4 541.6,144.4" fill="#64748B"/>
+<rect x="555.6" y="84.0" width="143.2" height="132.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="627.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔌</text>
+<text x="627.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Adapters</text>
+<text x="627.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Claude, MCP,</text>
+<text x="627.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Bedrock,</text>
+<text x="627.2" y="201.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">LangChain</text>
+<line x1="701.8" y1="150.4" x2="720.8" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="729.8,150.4 718.8,156.4 718.8,144.4" fill="#64748B"/>
+<rect x="732.8" y="84.0" width="143.2" height="132.8" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="804.4" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧪</text>
+<text x="804.4" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Tests + eval</text>
+<text x="804.4" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">contract, safety,</text>
+<text x="804.4" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">right tool</text>
+<text x="804.4" y="201.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">chosen?</text>
+</svg>

@@ -1,0 +1,14 @@
+[
+  {"test_id": "TC-001", "name": "Valid login with standard_user", "suite": "login", "status": "passed", "duration_ms": 1840, "error": ""},
+  {"test_id": "TC-002", "name": "Locked-out user sees an error", "suite": "login", "status": "passed", "duration_ms": 1310, "error": ""},
+  {"test_id": "TC-003", "name": "Empty password shows 'Password is required'", "suite": "login", "status": "passed", "duration_ms": 1205, "error": ""},
+  {"test_id": "TC-010", "name": "Sort products by price low to high", "suite": "inventory", "status": "failed", "duration_ms": 2950, "error": "AssertionError: prices not ascending [29.99, 9.99, 15.99] for problem_user"},
+  {"test_id": "TC-011", "name": "Add backpack to cart updates badge", "suite": "inventory", "status": "flaky", "duration_ms": 4120, "error": "TimeoutError: badge not visible after 5000 ms (passed on retry)"},
+  {"test_id": "TC-012", "name": "Product images load", "suite": "inventory", "status": "failed", "duration_ms": 2210, "error": "AssertionError: all images show the same dog picture for problem_user"},
+  {"test_id": "TC-020", "name": "Checkout step one keeps last name", "suite": "checkout", "status": "failed", "duration_ms": 3380, "error": "AssertionError: last name field empty after typing 'Smith'"},
+  {"test_id": "TC-021", "name": "Checkout totals include 8% tax", "suite": "checkout", "status": "passed", "duration_ms": 2760, "error": ""},
+  {"test_id": "TC-022", "name": "Finish completes the order", "suite": "checkout", "status": "failed", "duration_ms": 5120, "error": "AssertionError: 'Thank you for your order!' not shown for error_user"},
+  {"test_id": "TC-023", "name": "Cancel on overview returns to inventory", "suite": "checkout", "status": "skipped", "duration_ms": 0, "error": "skipped: blocked by TC-022"},
+  {"test_id": "TC-030", "name": "Logout from the menu", "suite": "menu", "status": "passed", "duration_ms": 1490, "error": ""},
+  {"test_id": "TC-031", "name": "Reset app state clears the cart", "suite": "menu", "status": "flaky", "duration_ms": 3900, "error": "AssertionError: badge still shows 1 (passed on retry)"}
+]

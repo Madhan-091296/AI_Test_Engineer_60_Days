@@ -1,0 +1,16 @@
+pytest>=8.0
+pytest-playwright>=0.5
+pytest-xdist>=3.5           # parallel runs: pytest -n 4
+pytest-html>=4.1
+pytest-rerunfailures>=14.0  # only for agreed, tracked reruns in CI (see docs/framework-guide.md)
+allure-pytest>=2.13
+jsonschema>=4.21
+axe-playwright-python>=0.1.4
+pillow>=10.0
+python-dotenv>=1.0
+playwright==1.66.0          # keep equal to the Docker image tag used in CI
+# the app under test, started by the framework for local and CI runs:
+fastapi>=0.110
+uvicorn>=0.27
+jinja2>=3.1
+python-multipart>=0.0.9

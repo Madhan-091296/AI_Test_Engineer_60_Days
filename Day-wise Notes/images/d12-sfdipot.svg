@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="309" viewBox="0 0 900 309" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="307" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">SFDIPOT: what to explore</text>
+<rect x="24.0" y="66.0" width="199.5" height="99.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="123.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🏗️</text>
+<text x="123.8" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Structure</text>
+<text x="123.8" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">pages, images, links</text>
+<rect x="241.5" y="66.0" width="199.5" height="99.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⚙️</text>
+<text x="341.2" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Function</text>
+<text x="341.2" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">what it does</text>
+<rect x="459.0" y="66.0" width="199.5" height="99.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔢</text>
+<text x="558.8" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Data</text>
+<text x="558.8" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">values in and out</text>
+<rect x="676.5" y="66.0" width="199.5" height="99.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="776.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔌</text>
+<text x="776.2" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Interfaces</text>
+<text x="776.2" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">UI, URLs, storage</text>
+<rect x="132.8" y="183.5" width="199.5" height="99.5" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="232.5" y="221.5" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">💻</text>
+<text x="232.5" y="245.5" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Platform</text>
+<text x="232.5" y="267.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">browsers, phones</text>
+<rect x="350.2" y="183.5" width="199.5" height="99.5" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="450.0" y="221.5" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧑‍🤝‍🧑</text>
+<text x="450.0" y="245.5" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Operations</text>
+<text x="450.0" y="267.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">how real users behave</text>
+<rect x="567.8" y="183.5" width="199.5" height="99.5" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="667.5" y="221.5" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⏰</text>
+<text x="667.5" y="245.5" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Time</text>
+<text x="667.5" y="267.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">slow, timeouts, order</text>
+</svg>

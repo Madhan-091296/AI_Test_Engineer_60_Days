@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="532" viewBox="0 0 900 532" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="530" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Red teaming: attack it before attackers do</text>
+<line x1="544.0" y1="142.8" x2="607.3" y2="163.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="615.8,166.2 603.5,168.5 607.2,157.1" fill="#64748B"/>
+<line x1="709.8" y1="252.8" x2="709.8" y2="302.2" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="709.8,311.2 703.8,300.2 715.8,300.2" fill="#64748B"/>
+<line x1="615.8" y1="397.8" x2="552.6" y2="418.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="544.0,421.2 552.6,412.1 556.3,423.5" fill="#64748B"/>
+<line x1="356.0" y1="421.2" x2="292.7" y2="400.6" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="284.2,397.8 296.5,395.5 292.8,406.9" fill="#64748B"/>
+<line x1="190.2" y1="311.3" x2="190.2" y2="261.8" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="190.2,252.8 196.2,263.8 184.2,263.8" fill="#64748B"/>
+<line x1="284.2" y1="166.2" x2="347.4" y2="145.6" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="356.0,142.8 347.4,151.9 343.7,140.5" fill="#64748B"/>
+<rect x="362.0" y="62.2" width="176.0" height="99.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="450.0" y="100.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📜</text>
+<text x="450.0" y="124.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Scope + permission</text>
+<text x="450.0" y="145.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">what, where, limits</text>
+<rect x="621.8" y="147.2" width="176.0" height="99.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="709.8" y="185.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🗂️</text>
+<text x="709.8" y="209.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Threat list</text>
+<text x="709.8" y="230.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">OWASP LLM Top 10</text>
+<rect x="621.8" y="317.2" width="176.0" height="99.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="709.8" y="355.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⚔️</text>
+<text x="709.8" y="379.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Attack cases</text>
+<text x="709.8" y="400.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">manual, then automated</text>
+<rect x="362.0" y="402.2" width="176.0" height="99.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="450.0" y="440.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⚖️</text>
+<text x="450.0" y="464.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Evaluate</text>
+<text x="450.0" y="485.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">rules, judge, humans</text>
+<rect x="102.2" y="317.3" width="176.0" height="99.5" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="190.2" y="355.3" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📝</text>
+<text x="190.2" y="379.3" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Report + fix</text>
+<text x="190.2" y="400.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">severity, evidence</text>
+<rect x="102.2" y="147.2" width="176.0" height="99.5" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="190.2" y="185.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔁</text>
+<text x="190.2" y="209.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Add to evals</text>
+<text x="190.2" y="230.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">so it never returns</text>
+</svg>

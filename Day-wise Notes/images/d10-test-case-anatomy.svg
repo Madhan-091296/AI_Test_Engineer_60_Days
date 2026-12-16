@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="342" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Anatomy of a good test case</text>
+<rect x="24.0" y="66.0" width="272.0" height="116.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="160.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🏷️</text>
+<text x="160.0" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">ID + requirement</text>
+<text x="160.0" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">TC-PAY-007 → REQ-PAY-03</text>
+<rect x="314.0" y="66.0" width="272.0" height="116.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="450.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📌</text>
+<text x="450.0" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Title</text>
+<text x="450.0" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Card payment fails with an expired</text>
+<text x="450.0" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">card</text>
+<rect x="604.0" y="66.0" width="272.0" height="116.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="740.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧱</text>
+<text x="740.0" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Preconditions</text>
+<text x="740.0" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Logged in, cart total Rs 1,200</text>
+<rect x="24.0" y="200.8" width="272.0" height="116.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="160.0" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔢</text>
+<text x="160.0" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Test data</text>
+<text x="160.0" y="286.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Exact card number, expiry 01/24</text>
+<rect x="314.0" y="200.8" width="272.0" height="116.8" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="450.0" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">👣</text>
+<text x="450.0" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Steps</text>
+<text x="450.0" y="286.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">1. Go to payment 2. Select card 3.</text>
+<text x="450.0" y="302.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Pay</text>
+<rect x="604.0" y="200.8" width="272.0" height="116.8" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="740.0" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">✅</text>
+<text x="740.0" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Expected result</text>
+<text x="740.0" y="286.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Exact message, no order created, no</text>
+<text x="740.0" y="302.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">charge</text>
+</svg>

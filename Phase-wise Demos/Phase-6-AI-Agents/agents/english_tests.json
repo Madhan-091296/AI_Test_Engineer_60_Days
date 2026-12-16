@@ -1,0 +1,16 @@
+[
+  {"name": "Valid login", "expected": "pass",
+   "steps": "1. Open https://www.saucedemo.com\n2. Log in as standard_user with password secret_sauce\nExpected: the page shows the title \"Products\""},
+  {"name": "Locked out user", "expected": "pass",
+   "steps": "1. Open https://www.saucedemo.com\n2. Log in as locked_out_user with password secret_sauce\nExpected: the error \"Epic sadface: Sorry, this user has been locked out.\" is shown"},
+  {"name": "Add two items", "expected": "pass",
+   "steps": "1. Open https://www.saucedemo.com and log in as standard_user / secret_sauce\n2. Add Sauce Labs Backpack and Sauce Labs Bike Light to the cart\n3. Open the cart\nExpected: \"Sauce Labs Backpack\" and \"Sauce Labs Bike Light\" are both listed"},
+  {"name": "Postal code required", "expected": "pass",
+   "steps": "1. Open https://www.saucedemo.com and log in as standard_user / secret_sauce\n2. Add Sauce Labs Backpack to the cart, open the cart, click Checkout\n3. Enter first name Asha and last name Rao, leave postal code empty, click Continue\nExpected: the error \"Error: Postal Code is required\" is shown"},
+  {"name": "Order total", "expected": "pass",
+   "steps": "1. Open https://www.saucedemo.com and log in as standard_user / secret_sauce\n2. Add Sauce Labs Backpack, check out as Asha Rao, postal code 560001, Continue\nExpected: \"Total: $32.39\" is shown"},
+  {"name": "Deliberately wrong expectation", "expected": "fail",
+   "steps": "1. Open https://www.saucedemo.com and log in as standard_user / secret_sauce\nExpected: the page title is \"Welcome to the shop\""},
+  {"name": "Disallowed site", "expected": "fail",
+   "steps": "1. Open https://www.example.com\nExpected: the page shows \"Example Domain\""}
+]

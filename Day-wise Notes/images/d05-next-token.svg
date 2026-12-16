@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="243" viewBox="0 0 900 243" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="241" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">How an LLM writes an answer</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">It predicts LIKELY text, not VERIFIED text: that is why it can hallucinate</text>
+<rect x="24.0" y="84.0" width="187.5" height="132.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="117.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⌨️</text>
+<text x="117.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Your prompt</text>
+<text x="117.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">'The login button is'</text>
+<line x1="214.5" y1="150.4" x2="233.5" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="242.5,150.4 231.5,156.4 231.5,144.4" fill="#64748B"/>
+<rect x="245.5" y="84.0" width="187.5" height="132.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="339.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧠</text>
+<text x="339.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Model predicts</text>
+<text x="339.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">likely next words:</text>
+<text x="339.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">'disabled' 40%, 'blue'</text>
+<text x="339.2" y="201.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">25%...</text>
+<line x1="436.0" y1="150.4" x2="455.0" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="464.0,150.4 453.0,156.4 453.0,144.4" fill="#64748B"/>
+<rect x="467.0" y="84.0" width="187.5" height="132.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="560.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎲</text>
+<text x="560.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Picks one</text>
+<text x="560.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">sampling: may differ</text>
+<text x="560.8" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">each run</text>
+<line x1="657.5" y1="150.4" x2="676.5" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="685.5,150.4 674.5,156.4 674.5,144.4" fill="#64748B"/>
+<rect x="688.5" y="84.0" width="187.5" height="132.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="782.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔁</text>
+<text x="782.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Repeats</text>
+<text x="782.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">word by word until done</text>
+</svg>

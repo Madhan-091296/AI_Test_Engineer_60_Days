@@ -1,0 +1,6 @@
+pytest>=8.0
+pytest-playwright>=0.5      # gives the page, context and browser fixtures and the --browser/--headed options
+pytest-html>=4.1
+pytest-xdist>=3.5
+openpyxl>=3.1
+playwright==1.66.0          # keep equal to the Docker image tag in Phase 8

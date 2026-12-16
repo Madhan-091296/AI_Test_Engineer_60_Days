@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="222" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">LLM judge biases and fixes</text>
+<rect x="24.0" y="66.0" width="156.0" height="131.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="102.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">↔️</text>
+<text x="102.0" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Position</text>
+<text x="102.0" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">prefers first</text>
+<text x="102.0" y="165.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">answer → swap order</text>
+<rect x="198.0" y="66.0" width="156.0" height="131.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="276.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📜</text>
+<text x="276.0" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Verbosity</text>
+<text x="276.0" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">prefers long</text>
+<text x="276.0" y="165.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">answers → rubric</text>
+<text x="276.0" y="181.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">says no</text>
+<rect x="372.0" y="66.0" width="156.0" height="131.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🪞</text>
+<text x="450.0" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Self-preference</text>
+<text x="450.0" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">likes its own style</text>
+<text x="450.0" y="165.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">→ different model</text>
+<rect x="546.0" y="66.0" width="156.0" height="131.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="624.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🍬</text>
+<text x="624.0" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Leniency</text>
+<text x="624.0" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">scores too high →</text>
+<text x="624.0" y="165.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">strict examples</text>
+<rect x="720.0" y="66.0" width="156.0" height="131.5" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="798.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎲</text>
+<text x="798.0" y="128.0" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Inconsistency</text>
+<text x="798.0" y="149.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">changes its mind →</text>
+<text x="798.0" y="165.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">binary + majority</text>
+<text x="798.0" y="181.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">vote</text>
+</svg>

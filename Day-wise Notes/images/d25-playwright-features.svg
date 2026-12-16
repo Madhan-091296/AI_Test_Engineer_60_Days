@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="362" viewBox="0 0 900 362" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="360" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">What Playwright gives you</text>
+<rect x="24.0" y="66.0" width="199.5" height="116.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="123.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⏳</text>
+<text x="123.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Auto-waiting</text>
+<text x="123.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">actions wait until</text>
+<text x="123.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">elements are ready</text>
+<rect x="241.5" y="66.0" width="199.5" height="116.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔁</text>
+<text x="341.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Web-first assertions</text>
+<text x="341.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">expect() retries until</text>
+<text x="341.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">true</text>
+<rect x="459.0" y="66.0" width="199.5" height="116.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🌐</text>
+<text x="558.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">3 browser engines</text>
+<text x="558.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Chromium, Firefox, WebKit</text>
+<rect x="676.5" y="66.0" width="199.5" height="116.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="776.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">👤</text>
+<text x="776.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Fast isolation</text>
+<text x="776.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">a new context per test, in</text>
+<text x="776.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">milliseconds</text>
+<rect x="24.0" y="200.8" width="199.5" height="135.5" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="123.8" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎥</text>
+<text x="123.8" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Codegen + trace</text>
+<text x="123.8" y="282.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">viewer</text>
+<text x="123.8" y="305.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">record tests, replay</text>
+<text x="123.8" y="321.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">failures</text>
+<rect x="241.5" y="200.8" width="199.5" height="135.5" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="341.2" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📱</text>
+<text x="341.2" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Emulation</text>
+<text x="341.2" y="286.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">devices, location, time</text>
+<text x="341.2" y="302.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">zone, offline</text>
+<rect x="459.0" y="200.8" width="199.5" height="135.5" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="558.8" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🚦</text>
+<text x="558.8" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Network control</text>
+<text x="558.8" y="286.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">block, mock, modify,</text>
+<text x="558.8" y="302.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">record (HAR)</text>
+<rect x="676.5" y="200.8" width="199.5" height="135.5" rx="14" fill="#FFF8C5" stroke="#B59400" stroke-width="2"/>
+<text x="776.2" y="238.8" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔌</text>
+<text x="776.2" y="263.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">API testing</text>
+<text x="776.2" y="286.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">APIRequestContext in the</text>
+<text x="776.2" y="302.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">same tests</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="227" viewBox="0 0 900 227" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="225" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">From a mistake to a failure</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">A defect that never runs never causes a failure</text>
+<rect x="24.0" y="84.0" width="261.3" height="116.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="154.7" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧑‍💻</text>
+<text x="154.7" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Error</text>
+<text x="154.7" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">A person makes a mistake: types &gt;</text>
+<text x="154.7" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">instead of &gt;=</text>
+<line x1="288.3" y1="142.4" x2="307.3" y2="142.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="316.3,142.4 305.3,148.4 305.3,136.4" fill="#64748B"/>
+<rect x="319.3" y="84.0" width="261.3" height="116.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="450.0" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🐞</text>
+<text x="450.0" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Defect (bug)</text>
+<text x="450.0" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">The mistake stays in the code:</text>
+<text x="450.0" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">18-year-olds are rejected</text>
+<line x1="583.7" y1="142.4" x2="602.7" y2="142.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="611.7,142.4 600.7,148.4 600.7,136.4" fill="#64748B"/>
+<rect x="614.7" y="84.0" width="261.3" height="116.8" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="745.3" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">💥</text>
+<text x="745.3" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Failure</text>
+<text x="745.3" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">The user sees it: an 18-year-old</text>
+<text x="745.3" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">cannot register</text>
+</svg>

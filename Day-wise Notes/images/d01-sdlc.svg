@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="243" viewBox="0 0 900 243" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="241" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">SDLC: how software gets built</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">Testers add value in every phase, not only in 'Testing'</text>
+<rect x="24.0" y="84.0" width="113.7" height="132.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="80.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📝</text>
+<text x="80.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Requirements</text>
+<text x="80.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Tester</text>
+<text x="80.8" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">reviews for</text>
+<text x="80.8" y="201.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">gaps</text>
+<line x1="140.7" y1="150.4" x2="159.7" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="168.7,150.4 157.7,156.4 157.7,144.4" fill="#64748B"/>
+<rect x="171.7" y="84.0" width="113.7" height="132.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="228.5" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📐</text>
+<text x="228.5" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Design</text>
+<text x="228.5" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Tester starts</text>
+<text x="228.5" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">planning</text>
+<line x1="288.3" y1="150.4" x2="307.3" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="316.3,150.4 305.3,156.4 305.3,144.4" fill="#64748B"/>
+<rect x="319.3" y="84.0" width="113.7" height="132.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="376.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">💻</text>
+<text x="376.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Development</text>
+<text x="376.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Tester writes</text>
+<text x="376.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">test cases</text>
+<line x1="436.0" y1="150.4" x2="455.0" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="464.0,150.4 453.0,156.4 453.0,144.4" fill="#64748B"/>
+<rect x="467.0" y="84.0" width="113.7" height="132.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="523.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧪</text>
+<text x="523.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Testing</text>
+<text x="523.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Run tests,</text>
+<text x="523.8" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">report bugs</text>
+<line x1="583.7" y1="150.4" x2="602.7" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="611.7,150.4 600.7,156.4 600.7,144.4" fill="#64748B"/>
+<rect x="614.7" y="84.0" width="113.7" height="132.8" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="671.5" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🚀</text>
+<text x="671.5" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Deployment</text>
+<text x="671.5" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Smoke test in</text>
+<text x="671.5" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">production</text>
+<line x1="731.3" y1="150.4" x2="750.3" y2="150.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="759.3,150.4 748.3,156.4 748.3,144.4" fill="#64748B"/>
+<rect x="762.3" y="84.0" width="113.7" height="132.8" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="819.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔧</text>
+<text x="819.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Maintenance</text>
+<text x="819.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Regression</text>
+<text x="819.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">testing</text>
+</svg>

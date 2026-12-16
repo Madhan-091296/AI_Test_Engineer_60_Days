@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="329" viewBox="0 0 900 329" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="327" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">AI in QA: a fast junior colleague</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">Use it for drafts. You review everything.</text>
+<rect x="40.0" y="84.0" width="380.0" height="219.0" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<rect x="40" y="84" width="380" height="50" rx="14" fill="#1E9E5A"/>
+<rect x="40" y="114" width="380" height="20" fill="#1E9E5A"/>
+<text x="230.0" y="117.0" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">👍  Good at</text>
+<circle cx="60" cy="155" r="4.5" fill="#1E9E5A"/>
+<text x="74.0" y="160.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Drafting scenarios and test cases fast</text>
+<circle cx="60" cy="184" r="4.5" fill="#1E9E5A"/>
+<text x="74.0" y="189.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Suggesting edge cases</text>
+<circle cx="60" cy="213" r="4.5" fill="#1E9E5A"/>
+<text x="74.0" y="218.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Explaining code and errors</text>
+<circle cx="60" cy="242" r="4.5" fill="#1E9E5A"/>
+<text x="74.0" y="247.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Turning notes into bug reports</text>
+<circle cx="60" cy="271" r="4.5" fill="#1E9E5A"/>
+<text x="74.0" y="276.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Generating test data</text>
+<rect x="480.0" y="84.0" width="380.0" height="219.0" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<rect x="480" y="84" width="380" height="50" rx="14" fill="#DC3B3B"/>
+<rect x="480" y="114" width="380" height="20" fill="#DC3B3B"/>
+<text x="670.0" y="117.0" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">⚠️  Bad at</text>
+<circle cx="500" cy="155" r="4.5" fill="#DC3B3B"/>
+<text x="514.0" y="160.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Knowing YOUR business rules</text>
+<circle cx="500" cy="184" r="4.5" fill="#DC3B3B"/>
+<text x="514.0" y="189.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Knowing what your app does today</text>
+<circle cx="500" cy="213" r="4.5" fill="#DC3B3B"/>
+<text x="514.0" y="218.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Guaranteeing correctness</text>
+<circle cx="500" cy="242" r="4.5" fill="#DC3B3B"/>
+<text x="514.0" y="247.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Remembering outside the chat</text>
+<circle cx="500" cy="271" r="4.5" fill="#DC3B3B"/>
+<text x="514.0" y="276.0" font-size="14" font-weight="normal" fill="#1F2937" text-anchor="start">Judging what matters to users</text>
+<circle cx="450.0" cy="193.5" r="28" fill="#1F2937"/>
+<text x="450.0" y="199.5" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">VS</text>
+</svg>

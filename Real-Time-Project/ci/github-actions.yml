@@ -1,0 +1,68 @@
+# Copy to .github/workflows/shopeasy-tests.yml at the root of your repository.
+# Smoke tests on every push and pull request; the full suite in three browsers every night.
+name: ShopEasy tests
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "30 20 * * *"            # 02:00 IST every night
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Real-Time-Project/shopeasy-playwright-framework
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Developer unit tests
+        working-directory: Real-Time-Project/shopeasy-app
+        run: pytest -q
+      - name: Smoke tests
+        run: pytest -m smoke -n 4 --junitxml=reports/junit.xml --html=reports/report.html --self-contained-html
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-reports
+          path: |
+            Real-Time-Project/shopeasy-playwright-framework/reports/
+            Real-Time-Project/shopeasy-playwright-framework/test-results/
+
+  regression:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    defaults:
+      run:
+        working-directory: Real-Time-Project/shopeasy-playwright-framework
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps ${{ matrix.browser }}
+      - name: Full suite (visual tests run only where their baselines were made)
+        run: >
+          pytest -n 4 -m "not visual" --browser ${{ matrix.browser }}
+          --junitxml=reports/junit-${{ matrix.browser }}.xml --alluredir=reports/allure
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regression-${{ matrix.browser }}
+          path: |
+            Real-Time-Project/shopeasy-playwright-framework/reports/
+            Real-Time-Project/shopeasy-playwright-framework/test-results/

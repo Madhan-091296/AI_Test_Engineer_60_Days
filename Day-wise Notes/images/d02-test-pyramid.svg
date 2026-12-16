@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="428" viewBox="0 0 900 428" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="426" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">The test pyramid</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">Many fast tests at the bottom, few slow tests at the top</text>
+<polygon points="300.0,86 300.0,86 357.5,164 242.5,164" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2.5"/>
+<text x="300.0" y="139.0" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">UAT</text>
+<text x="560.0" y="121.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">Business users confirm it meets their</text>
+<text x="560.0" y="138.6" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">needs</text>
+<line x1="348" y1="125" x2="550" y2="125" stroke="#D63F8C" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="242.5,164 357.5,164 415.0,242 185.0,242" fill="#FFF1D6" stroke="#E08A00" stroke-width="2.5"/>
+<text x="300.0" y="209.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">System / end-to-end</text>
+<text x="560.0" y="199.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">Few, slow, test the whole app like a user</text>
+<line x1="405" y1="203" x2="550" y2="203" stroke="#E08A00" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="185.0,242 415.0,242 472.5,320 127.5,320" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2.5"/>
+<text x="300.0" y="287.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Integration</text>
+<text x="560.0" y="277.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">Some: parts working together (APIs,</text>
+<text x="560.0" y="294.6" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">services)</text>
+<line x1="462" y1="281" x2="550" y2="281" stroke="#2F6FE4" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="127.5,320 472.5,320 530.0,398 70.0,398" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2.5"/>
+<text x="300.0" y="365.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Unit</text>
+<text x="560.0" y="355.0" font-size="13.5" font-weight="normal" fill="#4B5563" text-anchor="start">Many, fast, cheap: one function at a time</text>
+<line x1="520" y1="359" x2="550" y2="359" stroke="#1E9E5A" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "timeout_ms": 7000,
+  "customer": {"email": "asha@shopeasy.test"},
+  "admin": {"email": "admin@shopeasy.test"}
+}

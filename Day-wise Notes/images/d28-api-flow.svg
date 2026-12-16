@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="209" viewBox="0 0 900 209" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="207" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">What happens when you click 'Place order'</text>
+<rect x="24.0" y="66.0" width="143.2" height="116.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="95.6" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📱</text>
+<text x="95.6" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Client</text>
+<text x="95.6" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">browser, app or</text>
+<text x="95.6" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">your test</text>
+<line x1="170.2" y1="124.4" x2="189.2" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="198.2,124.4 187.2,130.4 187.2,118.4" fill="#64748B"/>
+<rect x="201.2" y="66.0" width="143.2" height="116.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="272.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📨</text>
+<text x="272.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Request</text>
+<text x="272.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">POST /orders +</text>
+<text x="272.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">JSON body</text>
+<line x1="347.4" y1="124.4" x2="366.4" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="375.4,124.4 364.4,130.4 364.4,118.4" fill="#64748B"/>
+<rect x="378.4" y="66.0" width="143.2" height="116.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🖥️</text>
+<text x="450.0" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Server (API)</text>
+<text x="450.0" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">checks rules,</text>
+<text x="450.0" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">saves data</text>
+<line x1="524.6" y1="124.4" x2="543.6" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="552.6,124.4 541.6,130.4 541.6,118.4" fill="#64748B"/>
+<rect x="555.6" y="66.0" width="143.2" height="116.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="627.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🗄️</text>
+<text x="627.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Database</text>
+<text x="627.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">stores the order</text>
+<line x1="701.8" y1="124.4" x2="720.8" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="729.8,124.4 718.8,130.4 718.8,118.4" fill="#64748B"/>
+<rect x="732.8" y="66.0" width="143.2" height="116.8" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="804.4" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📬</text>
+<text x="804.4" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Response</text>
+<text x="804.4" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">201 Created +</text>
+<text x="804.4" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">JSON</text>
+</svg>

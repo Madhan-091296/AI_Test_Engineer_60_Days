@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+reports/
+test-results/
+visual/actual/
+visual/diff/
+.pytest_cache/

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="242" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Status codes at a glance</text>
+<rect x="24.0" y="66.0" width="199.5" height="151.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="123.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">✅</text>
+<text x="123.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">2xx Success</text>
+<text x="123.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">200 OK · 201 Created · 204</text>
+<text x="123.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">No Content</text>
+<rect x="241.5" y="66.0" width="199.5" height="151.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">↪️</text>
+<text x="341.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">3xx Redirect</text>
+<text x="341.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">301 Moved · 304 Not</text>
+<text x="341.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Modified</text>
+<rect x="459.0" y="66.0" width="199.5" height="151.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🙋</text>
+<text x="558.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">4xx Your request is</text>
+<text x="558.8" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">wrong</text>
+<text x="558.8" y="170.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">400 Bad · 401 Not logged</text>
+<text x="558.8" y="186.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">in · 403 Not allowed · 404</text>
+<text x="558.8" y="202.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Not found · 429 Too many</text>
+<rect x="676.5" y="66.0" width="199.5" height="151.5" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="776.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔥</text>
+<text x="776.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">5xx Server failed</text>
+<text x="776.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">500 Error · 503</text>
+<text x="776.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Unavailable. 500 on bad</text>
+<text x="776.2" y="183.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">input = BUG</text>
+</svg>

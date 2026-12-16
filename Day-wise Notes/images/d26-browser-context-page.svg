@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="406" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Browser, context and page</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">Every test gets its own context: isolated, and fast</text>
+<rect x="60.0" y="84.0" width="780.0" height="300.0" rx="18" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="78.0" y="112.0" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="start">🌐 Browser</text>
+<text x="822.0" y="112.0" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="end">one Chromium process</text>
+<rect x="88.0" y="146.0" width="724.0" height="210.0" rx="18" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="106.0" y="174.0" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="start">👤 Context</text>
+<text x="794.0" y="174.0" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="end">like a fresh incognito profile: own cookies</text>
+<rect x="116.0" y="208.0" width="668.0" height="120.0" rx="18" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="134.0" y="236.0" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="start">📄 Page</text>
+<text x="766.0" y="236.0" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="end">one tab</text>
+</svg>

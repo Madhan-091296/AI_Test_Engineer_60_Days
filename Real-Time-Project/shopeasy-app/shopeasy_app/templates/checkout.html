@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Checkout{% endblock %}{% block page %}checkout{% endblock %}
+{% block content %}
+<h1>Checkout</h1>
+<form id="checkout-form" class="card checkout" novalidate>
+  <fieldset>
+    <legend>Delivery address</legend>
+    {% for field, label, kind in [("full_name", "Full name", "text"), ("phone", "Mobile number", "tel"),
+                                   ("address", "Address", "text"), ("city", "City", "text"), ("pin", "PIN code", "text")] %}
+      <label for="{{ field }}">{{ label }}</label>
+      <input id="{{ field }}" name="{{ field }}" type="{{ kind }}" aria-describedby="error-{{ field }}">
+      <p class="field-error" id="error-{{ field }}" data-testid="error-{{ field }}"></p>
+    {% endfor %}
+    <label for="state">State</label>
+    <select id="state" name="state" aria-describedby="error-state"><option value="">Choose a state</option>
+      {% for s in states %}<option>{{ s }}</option>{% endfor %}</select>
+    <p class="field-error" id="error-state" data-testid="error-state"></p>
+  </fieldset>
+  <fieldset>
+    <legend>Payment</legend>
+    <label class="radio"><input type="radio" name="payment_method" value="upi" checked> UPI</label>
+    <label class="radio"><input type="radio" name="payment_method" value="card"> Credit or debit card</label>
+    <label class="radio"><input type="radio" name="payment_method" value="netbanking"> Net banking</label>
+    <label class="radio"><input type="radio" name="payment_method" value="cod"> Cash on delivery</label>
+    <p class="field-error" id="error-payment_method" data-testid="error-payment_method"></p>
+    <div data-method="upi">
+      <label for="upi_id">UPI ID</label><input id="upi_id" name="upi_id" placeholder="name@okbank">
+      <p class="field-error" data-testid="error-upi_id"></p>
+    </div>
+    <div data-method="card" hidden>
+      <label for="card_number">Card number</label><input id="card_number" name="card_number" inputmode="numeric">
+      <p class="field-error" data-testid="error-card_number"></p>
+      <label for="card_expiry">Expiry (MM/YY)</label><input id="card_expiry" name="card_expiry" placeholder="MM/YY">
+      <p class="field-error" data-testid="error-card_expiry"></p>
+      <label for="card_cvv">CVV</label><input id="card_cvv" name="card_cvv" inputmode="numeric" maxlength="3">
+      <p class="field-error" data-testid="error-card_cvv"></p>
+    </div>
+    <div data-method="netbanking" hidden>
+      <label for="bank">Bank</label><select id="bank" name="bank"><option value="">Choose your bank</option>
+        {% for b in banks %}<option>{{ b }}</option>{% endfor %}</select>
+      <p class="field-error" data-testid="error-bank"></p>
+    </div>
+  </fieldset>
+  <p data-testid="checkout-total">Total to pay: <strong id="checkout-total"></strong></p>
+  <p id="checkout-error" class="notice error" role="alert" data-testid="checkout-error" hidden></p>
+  <button type="submit" class="primary" id="place-order">Place order</button>
+</form>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Help{% endblock %}{% block page %}help{% endblock %}
+{% block content %}
+<h1>Help centre</h1>
+<p>Ask our help assistant, or read the frequently asked questions.</p>
+<iframe src="/help/widget" title="Help assistant" class="help-frame" data-testid="help-frame"></iframe>
+<h2>Frequently asked questions</h2>
+<details><summary>How long does delivery take?</summary><p>Standard delivery is free and takes 3 to 5 business days. Express delivery costs Rs 149 and takes 1 to 2 business days.</p></details>
+<details><summary>Can I return an item?</summary><p>Yes, within 14 days of delivery, unless it is marked Final Sale.</p></details>
+<details><summary>Which coupons can I use?</summary><p>FIRST10 gives 10 percent off your first order, up to Rs 200.</p></details>
+{% endblock %}

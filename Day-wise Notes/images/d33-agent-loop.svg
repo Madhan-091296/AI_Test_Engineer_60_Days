@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="538" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">The agent loop</text>
+<text x="450.0" y="276.0" font-size="16" font-weight="bold" fill="#4B5563" text-anchor="middle">Guardrails: allowed</text>
+<text x="450.0" y="296.8" font-size="16" font-weight="bold" fill="#4B5563" text-anchor="middle">sites, step limit</text>
+<line x1="544.0" y1="165.3" x2="648.2" y2="224.3" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="656.0,228.7 643.5,228.5 649.4,218.1" fill="#64748B"/>
+<line x1="656.0" y1="335.3" x2="551.8" y2="394.3" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="544.0,398.7 550.6,388.1 556.5,398.5" fill="#64748B"/>
+<line x1="356.0" y1="398.7" x2="251.8" y2="339.7" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="244.0,335.3 256.5,335.5 250.6,345.9" fill="#64748B"/>
+<line x1="244.0" y1="228.7" x2="348.2" y2="169.7" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="356.0,165.3 349.4,175.9 343.5,165.5" fill="#64748B"/>
+<rect x="362.0" y="54.2" width="176.0" height="115.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="450.0" y="92.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧠</text>
+<text x="450.0" y="116.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Decide</text>
+<text x="450.0" y="137.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">LLM picks the next</text>
+<text x="450.0" y="153.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">action</text>
+<rect x="662.0" y="224.2" width="176.0" height="115.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="750.0" y="262.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🛠️</text>
+<text x="750.0" y="286.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Act</text>
+<text x="750.0" y="307.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">your code runs the</text>
+<text x="750.0" y="323.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">tool</text>
+<rect x="362.0" y="394.2" width="176.0" height="115.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="432.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">👀</text>
+<text x="450.0" y="456.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Observe</text>
+<text x="450.0" y="477.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">result goes back to</text>
+<text x="450.0" y="493.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">the LLM</text>
+<rect x="62.0" y="224.2" width="176.0" height="115.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="150.0" y="262.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🏁</text>
+<text x="150.0" y="286.2" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Done?</text>
+<text x="150.0" y="307.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">answer, or a stop</text>
+<text x="150.0" y="323.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">condition</text>
+</svg>

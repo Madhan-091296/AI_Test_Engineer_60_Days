@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="225" viewBox="0 0 900 225" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="223" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">The four ideas of OOP, in test automation</text>
+<rect x="24.0" y="66.0" width="199.5" height="132.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="123.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">💊</text>
+<text x="123.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Encapsulation</text>
+<text x="123.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">LoginPage hides its</text>
+<text x="123.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">locators; tests just call</text>
+<text x="123.8" y="183.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">login()</text>
+<rect x="241.5" y="66.0" width="199.5" height="132.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">👪</text>
+<text x="341.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Inheritance</text>
+<text x="341.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">LoginPage(BasePage) reuses</text>
+<text x="341.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">open() and the logger</text>
+<rect x="459.0" y="66.0" width="199.5" height="132.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎭</text>
+<text x="558.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Polymorphism</text>
+<text x="558.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Every page has open(),</text>
+<text x="558.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">each with its own path</text>
+<rect x="676.5" y="66.0" width="199.5" height="132.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="776.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🪟</text>
+<text x="776.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Abstraction</text>
+<text x="776.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Tests say cart.checkout(),</text>
+<text x="776.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">not the locator</text>
+</svg>

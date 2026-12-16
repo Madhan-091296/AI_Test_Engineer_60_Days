@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}ShopEasy{% endblock %} | ShopEasy</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page="{% block page %}{% endblock %}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="/products" data-testid="logo">ShopEasy</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/products">Products</a></li>
+        <li><a href="/help">Help</a></li>
+        {% if user %}
+          <li><a href="/cart" data-testid="cart-link">Cart <span class="badge" data-testid="cart-badge" aria-label="items in cart" hidden>0</span></a></li>
+          <li><a href="/orders">My orders</a></li>
+          <li><a href="/profile">Profile</a></li>
+          {% if user.role == "admin" %}<li><a href="/admin">Admin</a></li>{% endif %}
+          <li class="user-name" data-testid="user-name">Hi, {{ user.name.split(" ")[0] }}</li>
+          <li><form method="post" action="/logout"><button type="submit" class="link-button">Log out</button></form></li>
+        {% else %}
+          <li><a href="/login">Log in</a></li>
+          <li><a href="/register">Register</a></li>
+        {% endif %}
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <span data-testid="footer-copy">&copy; <span id="year"></span> ShopEasy. Prices include GST.</span>
+    <a href="/terms" target="_blank" rel="noopener">Terms and conditions</a>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" data-testid="toast" hidden></div>
+  <script>window.SHOPEASY = {loggedIn: {{ "true" if user else "false" }}, bugs: {{ "true" if bugs else "false" }}};</script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

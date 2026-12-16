@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="381" viewBox="0 0 900 381" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="379" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">The seven testing principles</text>
+<rect x="24.0" y="66.0" width="199.5" height="135.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="123.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔍</text>
+<text x="123.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Testing shows bugs</text>
+<text x="123.8" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">exist</text>
+<text x="123.8" y="170.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">It can never prove there</text>
+<text x="123.8" y="186.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">are none</text>
+<rect x="241.5" y="66.0" width="199.5" height="135.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">♾️</text>
+<text x="341.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Exhaustive testing is</text>
+<text x="341.2" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">impossible</text>
+<text x="341.2" y="170.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Choose inputs smartly</text>
+<rect x="459.0" y="66.0" width="199.5" height="135.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⏪</text>
+<text x="558.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Test early</text>
+<text x="558.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Bugs are cheaper to fix</text>
+<text x="558.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">early (shift left)</text>
+<rect x="676.5" y="66.0" width="199.5" height="135.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="776.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎯</text>
+<text x="776.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Defects cluster</text>
+<text x="776.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">A few modules hold most</text>
+<text x="776.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">bugs</text>
+<rect x="132.8" y="219.5" width="199.5" height="135.5" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="232.5" y="257.5" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🐛</text>
+<text x="232.5" y="282.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Pesticide paradox</text>
+<text x="232.5" y="305.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Same old tests stop</text>
+<text x="232.5" y="321.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">finding new bugs</text>
+<rect x="350.2" y="219.5" width="199.5" height="135.5" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="450.0" y="257.5" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧭</text>
+<text x="450.0" y="282.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Context matters</text>
+<text x="450.0" y="305.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">A game and a bank need</text>
+<text x="450.0" y="321.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">different testing</text>
+<rect x="567.8" y="219.5" width="199.5" height="135.5" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="667.5" y="257.5" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🚫</text>
+<text x="667.5" y="282.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Bug-free is not</text>
+<text x="667.5" y="301.2" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">enough</text>
+<text x="667.5" y="324.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">It must also meet the</text>
+<text x="667.5" y="340.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">user's need</text>
+</svg>

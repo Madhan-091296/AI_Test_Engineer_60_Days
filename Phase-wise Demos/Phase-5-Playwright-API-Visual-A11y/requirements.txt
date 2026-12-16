@@ -1,0 +1,7 @@
+pytest>=8.0
+pytest-playwright>=0.5      # browser fixtures, plus playwright.request for API tests
+pytest-html>=4.1
+jsonschema>=4.21
+pillow>=10.0                # compares screenshots for visual regression
+axe-playwright-python>=0.1.4
+playwright==1.66.0          # keep equal to the Docker image tag in Phase 8

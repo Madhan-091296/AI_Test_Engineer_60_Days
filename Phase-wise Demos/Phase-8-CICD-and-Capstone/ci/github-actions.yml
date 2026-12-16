@@ -1,0 +1,95 @@
+# Copy this file to .github/workflows/tests.yml at the root of a repository that contains
+# the Phase-4, Phase-5 and Phase-7 demo folders (for example, push the whole "Phase-wise Demos" folder).
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "30 1 * * *"            # every day at 01:30 UTC (07:00 IST)
+  workflow_dispatch:                 # "Run workflow" button
+
+jobs:
+  ui-tests:                          # Phase 4: Playwright, smoke on PRs, everything nightly
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Phase-4-Playwright-Framework
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Run UI tests
+        run: |
+          MARKERS="smoke"
+          if [ "${{ github.event_name }}" != "pull_request" ]; then MARKERS="smoke or regression or network"; fi
+          pytest -m "$MARKERS" -n 4 --junitxml=reports/junit.xml --html=reports/report.html --self-contained-html
+      - name: Upload reports and traces
+        if: always()                 # keep evidence especially when tests fail
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-reports
+          path: |
+            Phase-4-Playwright-Framework/reports/
+            Phase-4-Playwright-Framework/test-results/
+
+  api-tests:                         # Phase 5: API suite (runs in parallel with UI tests)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Phase-5-Playwright-API-Visual-A11y
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -m api --junitxml=reports/api-junit.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: api-reports
+          path: Phase-5-Playwright-API-Visual-A11y/reports/
+
+  ai-offline-checks:                 # Phase 7: datasets, scoring rules, retrieval: free, every commit
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Phase-7-AI-Evals
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest
+
+  ai-eval-gate:                      # Phase 7: costs money, so not on pull requests
+    needs: [ui-tests, api-tests, ai-offline-checks]
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Phase-7-AI-Evals
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Eval gate (blocks the release if quality drops)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PROMPT_VERSION: v1
+        run: pytest -m eval -s --junitxml=reports/eval-junit.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-reports
+          path: Phase-7-AI-Evals/reports/

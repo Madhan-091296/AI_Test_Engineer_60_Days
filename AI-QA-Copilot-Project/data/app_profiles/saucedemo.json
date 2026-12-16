@@ -1,0 +1,1127 @@
+{
+  "name": "saucedemo",
+  "base_url": "https://www.saucedemo.com",
+  "allowed_hosts": [
+    "www.saucedemo.com"
+  ],
+  "login_steps": [
+    {
+      "action": "fill",
+      "locator": "#user-name",
+      "value": "standard_user"
+    },
+    {
+      "action": "fill",
+      "locator": "#password",
+      "value": "secret_sauce"
+    },
+    {
+      "action": "click",
+      "locator": "#login-button"
+    }
+  ],
+  "explore_paths": [
+    "/inventory.html",
+    "/inventory-item.html?id=4",
+    "/cart.html",
+    "/checkout-step-one.html",
+    "/checkout-step-two.html",
+    "/checkout-complete.html"
+  ],
+  "explore_before_login": true,
+  "pages": {
+    "/ (before login)": [
+      {
+        "locator": "[data-test=\"login-container\"]",
+        "tag": "div",
+        "label": "Accepted usernames are: standard_user locked_out_u"
+      },
+      {
+        "locator": "[data-test=\"username\"]",
+        "tag": "input[text]",
+        "label": "Username"
+      },
+      {
+        "locator": "[data-test=\"password\"]",
+        "tag": "input[password]",
+        "label": "Password"
+      },
+      {
+        "locator": "[data-test=\"login-button\"]",
+        "tag": "input[submit]",
+        "label": "Login"
+      },
+      {
+        "locator": "[data-test=\"login-credentials-container\"]",
+        "tag": "div",
+        "label": "Accepted usernames are: standard_user locked_out_u"
+      },
+      {
+        "locator": "[data-test=\"login-credentials\"]",
+        "tag": "div",
+        "label": "Accepted usernames are: standard_user locked_out_u"
+      },
+      {
+        "locator": "[data-test=\"login-password\"]",
+        "tag": "div",
+        "label": "Password for all users: secret_sauce"
+      }
+    ],
+    "/inventory.html": [
+      {
+        "locator": "[data-test=\"header-container\"]",
+        "tag": "header",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "[data-test=\"primary-header\"]",
+        "tag": "div",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "#react-burger-menu-btn",
+        "tag": "button",
+        "label": "Open Menu"
+      },
+      {
+        "locator": "[data-test=\"open-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-sidebar-link\"]",
+        "tag": "a",
+        "label": "All Items"
+      },
+      {
+        "locator": "[data-test=\"dynamic-catalog-sidebar-link\"]",
+        "tag": "a",
+        "label": "Dynamic Catalog"
+      },
+      {
+        "locator": "[data-test=\"about-sidebar-link\"]",
+        "tag": "a",
+        "label": "About"
+      },
+      {
+        "locator": "[data-test=\"logout-sidebar-link\"]",
+        "tag": "a",
+        "label": "Logout"
+      },
+      {
+        "locator": "[data-test=\"reset-sidebar-link\"]",
+        "tag": "a",
+        "label": "Reset App State"
+      },
+      {
+        "locator": "#react-burger-cross-btn",
+        "tag": "button",
+        "label": "Close Menu"
+      },
+      {
+        "locator": "[data-test=\"close-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-link\"]",
+        "tag": "a",
+        "label": "Cart, 1 items"
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-badge\"]",
+        "tag": "span",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"secondary-header\"]",
+        "tag": "div",
+        "label": "Products Name (A to Z) Name (A to Z) Name (Z to A)"
+      },
+      {
+        "locator": "[data-test=\"title\"]",
+        "tag": "span",
+        "label": "Products"
+      },
+      {
+        "locator": "[data-test=\"active-option\"]",
+        "tag": "span",
+        "label": "Name (A to Z)"
+      },
+      {
+        "locator": "[data-test=\"product-sort-container\"]",
+        "tag": "select",
+        "label": "Sort products"
+      },
+      {
+        "locator": "[data-test=\"inventory-container\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack carry.allTheThings() with the "
+      },
+      {
+        "locator": "[data-test=\"inventory-list\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack carry.allTheThings() with the "
+      },
+      {
+        "locator": "[data-test=\"inventory-item\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack carry.allTheThings() with the "
+      },
+      {
+        "locator": "[data-test=\"item-4-img-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-sauce-labs-backpack-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-item-description\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack carry.allTheThings() with the "
+      },
+      {
+        "locator": "[data-test=\"item-4-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-name\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-desc\"]",
+        "tag": "div",
+        "label": "carry.allTheThings() with the sleek, streamlined S"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-price\"]",
+        "tag": "div",
+        "label": "$29.99"
+      },
+      {
+        "locator": "[data-test=\"remove-sauce-labs-backpack\"]",
+        "tag": "button",
+        "label": "Remove"
+      },
+      {
+        "locator": "[data-test=\"item-0-img-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Bike Light"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-sauce-labs-bike-light-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"item-0-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Bike Light"
+      },
+      {
+        "locator": "[data-test=\"add-to-cart-sauce-labs-bike-light\"]",
+        "tag": "button",
+        "label": "Add to cart"
+      },
+      {
+        "locator": "[data-test=\"item-1-img-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Bolt T-Shirt"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-sauce-labs-bolt-t-shirt-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"item-1-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Bolt T-Shirt"
+      },
+      {
+        "locator": "[data-test=\"add-to-cart-sauce-labs-bolt-t-shirt\"]",
+        "tag": "button",
+        "label": "Add to cart"
+      },
+      {
+        "locator": "[data-test=\"item-5-img-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Fleece Jacket"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-sauce-labs-fleece-jacket-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"item-5-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Fleece Jacket"
+      },
+      {
+        "locator": "[data-test=\"add-to-cart-sauce-labs-fleece-jacket\"]",
+        "tag": "button",
+        "label": "Add to cart"
+      },
+      {
+        "locator": "[data-test=\"item-2-img-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Onesie"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-sauce-labs-onesie-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"item-2-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Onesie"
+      },
+      {
+        "locator": "[data-test=\"add-to-cart-sauce-labs-onesie\"]",
+        "tag": "button",
+        "label": "Add to cart"
+      },
+      {
+        "locator": "[data-test=\"item-3-img-link\"]",
+        "tag": "a",
+        "label": "View details for Test.allTheThings() T-Shirt (Red)"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-test.allthethings()-t-shirt-(red)-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"item-3-title-link\"]",
+        "tag": "a",
+        "label": "View details for Test.allTheThings() T-Shirt (Red)"
+      },
+      {
+        "locator": "[data-test=\"add-to-cart-test.allthethings()-t-shirt-(red)\"]",
+        "tag": "button",
+        "label": "Add to cart"
+      },
+      {
+        "locator": "[data-test=\"footer\"]",
+        "tag": "footer",
+        "label": "X Facebook LinkedIn © 2026 Sauce Labs. All Rights "
+      },
+      {
+        "locator": "[data-test=\"social-x\"]",
+        "tag": "a",
+        "label": "X"
+      },
+      {
+        "locator": "[data-test=\"social-facebook\"]",
+        "tag": "a",
+        "label": "Facebook"
+      },
+      {
+        "locator": "[data-test=\"social-linkedin\"]",
+        "tag": "a",
+        "label": "LinkedIn"
+      },
+      {
+        "locator": "[data-test=\"footer-copy\"]",
+        "tag": "div",
+        "label": "© 2026 Sauce Labs. All Rights Reserved. Terms of S"
+      }
+    ],
+    "/inventory-item.html?id=4": [
+      {
+        "locator": "[data-test=\"header-container\"]",
+        "tag": "header",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "[data-test=\"primary-header\"]",
+        "tag": "div",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "#react-burger-menu-btn",
+        "tag": "button",
+        "label": "Open Menu"
+      },
+      {
+        "locator": "[data-test=\"open-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-sidebar-link\"]",
+        "tag": "a",
+        "label": "All Items"
+      },
+      {
+        "locator": "[data-test=\"dynamic-catalog-sidebar-link\"]",
+        "tag": "a",
+        "label": "Dynamic Catalog"
+      },
+      {
+        "locator": "[data-test=\"about-sidebar-link\"]",
+        "tag": "a",
+        "label": "About"
+      },
+      {
+        "locator": "[data-test=\"logout-sidebar-link\"]",
+        "tag": "a",
+        "label": "Logout"
+      },
+      {
+        "locator": "[data-test=\"reset-sidebar-link\"]",
+        "tag": "a",
+        "label": "Reset App State"
+      },
+      {
+        "locator": "#react-burger-cross-btn",
+        "tag": "button",
+        "label": "Close Menu"
+      },
+      {
+        "locator": "[data-test=\"close-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-link\"]",
+        "tag": "a",
+        "label": "Cart, 1 items"
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-badge\"]",
+        "tag": "span",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"secondary-header\"]",
+        "tag": "div",
+        "label": "Back to products"
+      },
+      {
+        "locator": "[data-test=\"back-to-products\"]",
+        "tag": "button",
+        "label": "Back to products"
+      },
+      {
+        "locator": "[data-test=\"inventory-container\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack carry.allTheThings() with the "
+      },
+      {
+        "locator": "[data-test=\"inventory-item\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack carry.allTheThings() with the "
+      },
+      {
+        "locator": "[data-test=\"item-sauce-labs-backpack-img\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-item-name\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-desc\"]",
+        "tag": "div",
+        "label": "carry.allTheThings() with the sleek, streamlined S"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-price\"]",
+        "tag": "div",
+        "label": "$29.99"
+      },
+      {
+        "locator": "[data-test=\"remove\"]",
+        "tag": "button",
+        "label": "Remove"
+      },
+      {
+        "locator": "[data-test=\"footer\"]",
+        "tag": "footer",
+        "label": "X Facebook LinkedIn © 2026 Sauce Labs. All Rights "
+      },
+      {
+        "locator": "[data-test=\"social-x\"]",
+        "tag": "a",
+        "label": "X"
+      },
+      {
+        "locator": "[data-test=\"social-facebook\"]",
+        "tag": "a",
+        "label": "Facebook"
+      },
+      {
+        "locator": "[data-test=\"social-linkedin\"]",
+        "tag": "a",
+        "label": "LinkedIn"
+      },
+      {
+        "locator": "[data-test=\"footer-copy\"]",
+        "tag": "div",
+        "label": "© 2026 Sauce Labs. All Rights Reserved. Terms of S"
+      }
+    ],
+    "/cart.html": [
+      {
+        "locator": "[data-test=\"header-container\"]",
+        "tag": "header",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "[data-test=\"primary-header\"]",
+        "tag": "div",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "#react-burger-menu-btn",
+        "tag": "button",
+        "label": "Open Menu"
+      },
+      {
+        "locator": "[data-test=\"open-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-sidebar-link\"]",
+        "tag": "a",
+        "label": "All Items"
+      },
+      {
+        "locator": "[data-test=\"dynamic-catalog-sidebar-link\"]",
+        "tag": "a",
+        "label": "Dynamic Catalog"
+      },
+      {
+        "locator": "[data-test=\"about-sidebar-link\"]",
+        "tag": "a",
+        "label": "About"
+      },
+      {
+        "locator": "[data-test=\"logout-sidebar-link\"]",
+        "tag": "a",
+        "label": "Logout"
+      },
+      {
+        "locator": "[data-test=\"reset-sidebar-link\"]",
+        "tag": "a",
+        "label": "Reset App State"
+      },
+      {
+        "locator": "#react-burger-cross-btn",
+        "tag": "button",
+        "label": "Close Menu"
+      },
+      {
+        "locator": "[data-test=\"close-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-link\"]",
+        "tag": "a",
+        "label": "Cart, 1 items"
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-badge\"]",
+        "tag": "span",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"secondary-header\"]",
+        "tag": "div",
+        "label": "Your Cart"
+      },
+      {
+        "locator": "[data-test=\"title\"]",
+        "tag": "span",
+        "label": "Your Cart"
+      },
+      {
+        "locator": "[data-test=\"cart-contents-container\"]",
+        "tag": "div",
+        "label": "QTYDescription 1 Sauce Labs Backpack carry.allTheT"
+      },
+      {
+        "locator": "[data-test=\"cart-list\"]",
+        "tag": "div",
+        "label": "QTYDescription 1 Sauce Labs Backpack carry.allTheT"
+      },
+      {
+        "locator": "[data-test=\"cart-quantity-label\"]",
+        "tag": "div",
+        "label": "QTY"
+      },
+      {
+        "locator": "[data-test=\"cart-desc-label\"]",
+        "tag": "div",
+        "label": "Description"
+      },
+      {
+        "locator": "[data-test=\"inventory-item\"]",
+        "tag": "div",
+        "label": "1 Sauce Labs Backpack carry.allTheThings() with th"
+      },
+      {
+        "locator": "[data-test=\"item-quantity\"]",
+        "tag": "div",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"item-4-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-name\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-desc\"]",
+        "tag": "div",
+        "label": "carry.allTheThings() with the sleek, streamlined S"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-price\"]",
+        "tag": "div",
+        "label": "$29.99"
+      },
+      {
+        "locator": "[data-test=\"remove-sauce-labs-backpack\"]",
+        "tag": "button",
+        "label": "Remove"
+      },
+      {
+        "locator": "[data-test=\"continue-shopping\"]",
+        "tag": "button",
+        "label": "Continue Shopping"
+      },
+      {
+        "locator": "[data-test=\"checkout\"]",
+        "tag": "button",
+        "label": "Checkout"
+      },
+      {
+        "locator": "[data-test=\"footer\"]",
+        "tag": "footer",
+        "label": "X Facebook LinkedIn © 2026 Sauce Labs. All Rights "
+      },
+      {
+        "locator": "[data-test=\"social-x\"]",
+        "tag": "a",
+        "label": "X"
+      },
+      {
+        "locator": "[data-test=\"social-facebook\"]",
+        "tag": "a",
+        "label": "Facebook"
+      },
+      {
+        "locator": "[data-test=\"social-linkedin\"]",
+        "tag": "a",
+        "label": "LinkedIn"
+      },
+      {
+        "locator": "[data-test=\"footer-copy\"]",
+        "tag": "div",
+        "label": "© 2026 Sauce Labs. All Rights Reserved. Terms of S"
+      }
+    ],
+    "/checkout-step-one.html": [
+      {
+        "locator": "[data-test=\"header-container\"]",
+        "tag": "header",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "[data-test=\"primary-header\"]",
+        "tag": "div",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "#react-burger-menu-btn",
+        "tag": "button",
+        "label": "Open Menu"
+      },
+      {
+        "locator": "[data-test=\"open-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-sidebar-link\"]",
+        "tag": "a",
+        "label": "All Items"
+      },
+      {
+        "locator": "[data-test=\"dynamic-catalog-sidebar-link\"]",
+        "tag": "a",
+        "label": "Dynamic Catalog"
+      },
+      {
+        "locator": "[data-test=\"about-sidebar-link\"]",
+        "tag": "a",
+        "label": "About"
+      },
+      {
+        "locator": "[data-test=\"logout-sidebar-link\"]",
+        "tag": "a",
+        "label": "Logout"
+      },
+      {
+        "locator": "[data-test=\"reset-sidebar-link\"]",
+        "tag": "a",
+        "label": "Reset App State"
+      },
+      {
+        "locator": "#react-burger-cross-btn",
+        "tag": "button",
+        "label": "Close Menu"
+      },
+      {
+        "locator": "[data-test=\"close-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-link\"]",
+        "tag": "a",
+        "label": "Cart, 1 items"
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-badge\"]",
+        "tag": "span",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"secondary-header\"]",
+        "tag": "div",
+        "label": "Checkout: Your Information"
+      },
+      {
+        "locator": "[data-test=\"title\"]",
+        "tag": "span",
+        "label": "Checkout: Your Information"
+      },
+      {
+        "locator": "[data-test=\"checkout-info-container\"]",
+        "tag": "div",
+        "label": "Error: First Name is required Cancel"
+      },
+      {
+        "locator": "[data-test=\"firstName\"]",
+        "tag": "input[text]",
+        "label": "First Name"
+      },
+      {
+        "locator": "[data-test=\"lastName\"]",
+        "tag": "input[text]",
+        "label": "Last Name"
+      },
+      {
+        "locator": "[data-test=\"postalCode\"]",
+        "tag": "input[text]",
+        "label": "Zip/Postal Code"
+      },
+      {
+        "locator": "[data-test=\"error\"]",
+        "tag": "h3",
+        "label": "Error: First Name is required"
+      },
+      {
+        "locator": "[data-test=\"error-button\"]",
+        "tag": "button",
+        "label": "Dismiss error"
+      },
+      {
+        "locator": "[data-test=\"cancel\"]",
+        "tag": "button",
+        "label": "Cancel"
+      },
+      {
+        "locator": "[data-test=\"continue\"]",
+        "tag": "input[submit]",
+        "label": "Continue"
+      },
+      {
+        "locator": "[data-test=\"footer\"]",
+        "tag": "footer",
+        "label": "X Facebook LinkedIn © 2026 Sauce Labs. All Rights "
+      },
+      {
+        "locator": "[data-test=\"social-x\"]",
+        "tag": "a",
+        "label": "X"
+      },
+      {
+        "locator": "[data-test=\"social-facebook\"]",
+        "tag": "a",
+        "label": "Facebook"
+      },
+      {
+        "locator": "[data-test=\"social-linkedin\"]",
+        "tag": "a",
+        "label": "LinkedIn"
+      },
+      {
+        "locator": "[data-test=\"footer-copy\"]",
+        "tag": "div",
+        "label": "© 2026 Sauce Labs. All Rights Reserved. Terms of S"
+      }
+    ],
+    "/checkout-step-two.html": [
+      {
+        "locator": "[data-test=\"header-container\"]",
+        "tag": "header",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "[data-test=\"primary-header\"]",
+        "tag": "div",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "#react-burger-menu-btn",
+        "tag": "button",
+        "label": "Open Menu"
+      },
+      {
+        "locator": "[data-test=\"open-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-sidebar-link\"]",
+        "tag": "a",
+        "label": "All Items"
+      },
+      {
+        "locator": "[data-test=\"dynamic-catalog-sidebar-link\"]",
+        "tag": "a",
+        "label": "Dynamic Catalog"
+      },
+      {
+        "locator": "[data-test=\"about-sidebar-link\"]",
+        "tag": "a",
+        "label": "About"
+      },
+      {
+        "locator": "[data-test=\"logout-sidebar-link\"]",
+        "tag": "a",
+        "label": "Logout"
+      },
+      {
+        "locator": "[data-test=\"reset-sidebar-link\"]",
+        "tag": "a",
+        "label": "Reset App State"
+      },
+      {
+        "locator": "#react-burger-cross-btn",
+        "tag": "button",
+        "label": "Close Menu"
+      },
+      {
+        "locator": "[data-test=\"close-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-link\"]",
+        "tag": "a",
+        "label": "Cart, 1 items"
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-badge\"]",
+        "tag": "span",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"secondary-header\"]",
+        "tag": "div",
+        "label": "Checkout: Overview"
+      },
+      {
+        "locator": "[data-test=\"title\"]",
+        "tag": "span",
+        "label": "Checkout: Overview"
+      },
+      {
+        "locator": "[data-test=\"checkout-summary-container\"]",
+        "tag": "div",
+        "label": "QTYDescription 1 Sauce Labs Backpack carry.allTheT"
+      },
+      {
+        "locator": "[data-test=\"cart-list\"]",
+        "tag": "div",
+        "label": "QTYDescription 1 Sauce Labs Backpack carry.allTheT"
+      },
+      {
+        "locator": "[data-test=\"cart-quantity-label\"]",
+        "tag": "div",
+        "label": "QTY"
+      },
+      {
+        "locator": "[data-test=\"cart-desc-label\"]",
+        "tag": "div",
+        "label": "Description"
+      },
+      {
+        "locator": "[data-test=\"inventory-item\"]",
+        "tag": "div",
+        "label": "1 Sauce Labs Backpack carry.allTheThings() with th"
+      },
+      {
+        "locator": "[data-test=\"item-quantity\"]",
+        "tag": "div",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"item-4-title-link\"]",
+        "tag": "a",
+        "label": "View details for Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-name\"]",
+        "tag": "div",
+        "label": "Sauce Labs Backpack"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-desc\"]",
+        "tag": "div",
+        "label": "carry.allTheThings() with the sleek, streamlined S"
+      },
+      {
+        "locator": "[data-test=\"inventory-item-price\"]",
+        "tag": "div",
+        "label": "$29.99"
+      },
+      {
+        "locator": "[data-test=\"payment-info-label\"]",
+        "tag": "div",
+        "label": "Payment Information:"
+      },
+      {
+        "locator": "[data-test=\"payment-info-value\"]",
+        "tag": "div",
+        "label": "SauceCard #31337"
+      },
+      {
+        "locator": "[data-test=\"shipping-info-label\"]",
+        "tag": "div",
+        "label": "Shipping Information:"
+      },
+      {
+        "locator": "[data-test=\"shipping-info-value\"]",
+        "tag": "div",
+        "label": "Free Pony Express Delivery!"
+      },
+      {
+        "locator": "[data-test=\"total-info-label\"]",
+        "tag": "div",
+        "label": "Price Total"
+      },
+      {
+        "locator": "[data-test=\"subtotal-label\"]",
+        "tag": "div",
+        "label": "Item total: $29.99"
+      },
+      {
+        "locator": "[data-test=\"tax-label\"]",
+        "tag": "div",
+        "label": "Tax: $2.40"
+      },
+      {
+        "locator": "[data-test=\"total-label\"]",
+        "tag": "div",
+        "label": "Total: $32.39"
+      },
+      {
+        "locator": "[data-test=\"cancel\"]",
+        "tag": "button",
+        "label": "Cancel"
+      },
+      {
+        "locator": "[data-test=\"finish\"]",
+        "tag": "button",
+        "label": "Finish"
+      },
+      {
+        "locator": "[data-test=\"footer\"]",
+        "tag": "footer",
+        "label": "X Facebook LinkedIn © 2026 Sauce Labs. All Rights "
+      },
+      {
+        "locator": "[data-test=\"social-x\"]",
+        "tag": "a",
+        "label": "X"
+      },
+      {
+        "locator": "[data-test=\"social-facebook\"]",
+        "tag": "a",
+        "label": "Facebook"
+      },
+      {
+        "locator": "[data-test=\"social-linkedin\"]",
+        "tag": "a",
+        "label": "LinkedIn"
+      },
+      {
+        "locator": "[data-test=\"footer-copy\"]",
+        "tag": "div",
+        "label": "© 2026 Sauce Labs. All Rights Reserved. Terms of S"
+      }
+    ],
+    "/checkout-complete.html": [
+      {
+        "locator": "[data-test=\"header-container\"]",
+        "tag": "header",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "[data-test=\"primary-header\"]",
+        "tag": "div",
+        "label": "Open Menu All Items Dynamic Catalog About Logout R"
+      },
+      {
+        "locator": "#react-burger-menu-btn",
+        "tag": "button",
+        "label": "Open Menu"
+      },
+      {
+        "locator": "[data-test=\"open-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"inventory-sidebar-link\"]",
+        "tag": "a",
+        "label": "All Items"
+      },
+      {
+        "locator": "[data-test=\"dynamic-catalog-sidebar-link\"]",
+        "tag": "a",
+        "label": "Dynamic Catalog"
+      },
+      {
+        "locator": "[data-test=\"about-sidebar-link\"]",
+        "tag": "a",
+        "label": "About"
+      },
+      {
+        "locator": "[data-test=\"logout-sidebar-link\"]",
+        "tag": "a",
+        "label": "Logout"
+      },
+      {
+        "locator": "[data-test=\"reset-sidebar-link\"]",
+        "tag": "a",
+        "label": "Reset App State"
+      },
+      {
+        "locator": "#react-burger-cross-btn",
+        "tag": "button",
+        "label": "Close Menu"
+      },
+      {
+        "locator": "[data-test=\"close-menu\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-link\"]",
+        "tag": "a",
+        "label": "Cart, 1 items"
+      },
+      {
+        "locator": "[data-test=\"shopping-cart-badge\"]",
+        "tag": "span",
+        "label": "1"
+      },
+      {
+        "locator": "[data-test=\"secondary-header\"]",
+        "tag": "div",
+        "label": "Checkout: Complete!"
+      },
+      {
+        "locator": "[data-test=\"title\"]",
+        "tag": "span",
+        "label": "Checkout: Complete!"
+      },
+      {
+        "locator": "[data-test=\"checkout-complete-container\"]",
+        "tag": "div",
+        "label": "Thank you for your order! Your order has been disp"
+      },
+      {
+        "locator": "[data-test=\"pony-express\"]",
+        "tag": "img",
+        "label": ""
+      },
+      {
+        "locator": "[data-test=\"complete-header\"]",
+        "tag": "h2",
+        "label": "Thank you for your order!"
+      },
+      {
+        "locator": "[data-test=\"complete-text\"]",
+        "tag": "div",
+        "label": "Your order has been dispatched, and will arrive ju"
+      },
+      {
+        "locator": "[data-test=\"back-to-products\"]",
+        "tag": "button",
+        "label": "Back Home"
+      },
+      {
+        "locator": "[data-test=\"footer\"]",
+        "tag": "footer",
+        "label": "X Facebook LinkedIn © 2026 Sauce Labs. All Rights "
+      },
+      {
+        "locator": "[data-test=\"social-x\"]",
+        "tag": "a",
+        "label": "X"
+      },
+      {
+        "locator": "[data-test=\"social-facebook\"]",
+        "tag": "a",
+        "label": "Facebook"
+      },
+      {
+        "locator": "[data-test=\"social-linkedin\"]",
+        "tag": "a",
+        "label": "LinkedIn"
+      },
+      {
+        "locator": "[data-test=\"footer-copy\"]",
+        "tag": "div",
+        "label": "© 2026 Sauce Labs. All Rights Reserved. Terms of S"
+      }
+    ]
+  },
+  "path_steps": {
+    "/checkout-step-one.html": [
+      {
+        "action": "click",
+        "locator": "#continue"
+      }
+    ],
+    "/inventory.html": [
+      {
+        "action": "click",
+        "locator": "#add-to-cart-sauce-labs-backpack"
+      }
+    ]
+  }
+}

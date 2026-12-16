@@ -1,0 +1,16 @@
+anthropic>=0.60
+pydantic>=2.6
+streamlit>=1.35
+pandas>=2.2
+openpyxl>=3.1
+playwright>=1.45
+mcp[cli]>=2.0
+pytest>=8.0
+# Day 35: LangChain and LangGraph
+langchain>=1.0
+langgraph>=1.0
+langchain-anthropic>=1.0
+chromadb>=0.5
+# Day 36: Amazon Bedrock
+boto3>=1.40
+langchain-aws>=1.0

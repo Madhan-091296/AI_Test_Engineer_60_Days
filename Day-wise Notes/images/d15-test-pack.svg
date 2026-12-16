@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="838" viewBox="0 0 900 838" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="836" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Mini project: a complete manual test pack</text>
+<rect x="150.0" y="66.0" width="600.0" height="68.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="450.0" y="97.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">1. Requirement analysis</text>
+<text x="450.0" y="119.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 8</text>
+<text x="182.0" y="109.4" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔍</text>
+<line x1="450.0" y1="136.8" x2="450.0" y2="151.8" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,160.8 444.0,149.8 456.0,149.8" fill="#64748B"/>
+<rect x="150.0" y="162.8" width="600.0" height="68.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="450.0" y="193.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">2. Scenarios</text>
+<text x="450.0" y="216.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 9</text>
+<text x="182.0" y="206.1" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🗺️</text>
+<line x1="450.0" y1="233.5" x2="450.0" y2="248.5" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,257.5 444.0,246.5 456.0,246.5" fill="#64748B"/>
+<rect x="150.0" y="259.5" width="600.0" height="68.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="290.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">3. Test cases</text>
+<text x="450.0" y="313.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 10</text>
+<text x="182.0" y="302.9" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📋</text>
+<line x1="450.0" y1="330.2" x2="450.0" y2="345.2" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,354.2 444.0,343.2 456.0,343.2" fill="#64748B"/>
+<rect x="150.0" y="356.2" width="600.0" height="68.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="450.0" y="387.2" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">4. Test data</text>
+<text x="450.0" y="410.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 11</text>
+<text x="182.0" y="399.6" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔢</text>
+<line x1="450.0" y1="427.0" x2="450.0" y2="442.0" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,451.0 444.0,440.0 456.0,440.0" fill="#64748B"/>
+<rect x="150.0" y="453.0" width="600.0" height="68.8" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="450.0" y="484.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">5. Exploratory report</text>
+<text x="450.0" y="506.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 12</text>
+<text x="182.0" y="496.4" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧭</text>
+<line x1="450.0" y1="523.8" x2="450.0" y2="538.8" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,547.8 444.0,536.8 456.0,536.8" fill="#64748B"/>
+<rect x="150.0" y="549.8" width="600.0" height="68.8" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="450.0" y="580.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">6. Bug reports</text>
+<text x="450.0" y="603.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 13</text>
+<text x="182.0" y="593.1" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🐞</text>
+<line x1="450.0" y1="620.5" x2="450.0" y2="635.5" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,644.5 444.0,633.5 456.0,633.5" fill="#64748B"/>
+<rect x="150.0" y="646.5" width="600.0" height="68.8" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="450.0" y="677.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">7. Plan, RTM, summary</text>
+<text x="450.0" y="700.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Day 13</text>
+<text x="182.0" y="689.9" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📊</text>
+<line x1="450.0" y1="717.2" x2="450.0" y2="732.2" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="450.0,741.2 444.0,730.2 456.0,730.2" fill="#64748B"/>
+<rect x="150.0" y="743.2" width="600.0" height="68.8" rx="14" fill="#FFF8C5" stroke="#B59400" stroke-width="2"/>
+<text x="450.0" y="774.2" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">8. AI usage log + review</text>
+<text x="450.0" y="797.0" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Today</text>
+<text x="182.0" y="786.6" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📒</text>
+</svg>

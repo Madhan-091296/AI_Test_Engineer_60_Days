@@ -1,0 +1,10 @@
+[
+  {"id": "BUG-101", "title": "Cart badge does not update after Add to cart for problem_user", "summary": "Clicking Add to cart on some products as problem_user leaves the button unchanged and the badge empty.", "status": "Open"},
+  {"id": "BUG-102", "title": "Last name field does not keep text on checkout for problem_user", "summary": "Typing into Last Name on the checkout information page shows a wrong letter or nothing; Continue then says Last Name is required.", "status": "Open"},
+  {"id": "BUG-103", "title": "Finish does not complete the order for error_user", "summary": "On the checkout overview, clicking Finish as error_user does not show the confirmation page.", "status": "In progress"},
+  {"id": "BUG-104", "title": "Product images all show the same dog picture for problem_user", "summary": "Every product on the inventory page shows an identical image.", "status": "Open"},
+  {"id": "BUG-105", "title": "Sorting has no effect for problem_user", "summary": "Selecting any sort order leaves the product list unchanged.", "status": "Open"},
+  {"id": "BUG-106", "title": "Inventory page loads slowly for performance_glitch_user", "summary": "After login the Products page takes several seconds to appear.", "status": "Won't fix"},
+  {"id": "BUG-107", "title": "Restful Booker returns 500 when firstname is missing", "summary": "POST /booking without firstname returns Internal Server Error instead of 400 with a message.", "status": "Open"},
+  {"id": "BUG-108", "title": "Login page has no level-one heading", "summary": "Accessibility scan: page-has-heading-one and region rules fail on the login page.", "status": "Open"}
+]

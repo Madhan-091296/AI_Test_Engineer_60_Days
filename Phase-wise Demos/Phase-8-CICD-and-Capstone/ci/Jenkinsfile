@@ -1,0 +1,39 @@
+// Jenkins version of the same pipeline (Day 42). Needs a Jenkins agent with Python 3.10+.
+pipeline {
+  agent any
+  triggers { cron('H 1 * * *') }                       // nightly
+  stages {
+    stage('UI tests (Phase 4)') {
+      steps {
+        dir('Phase-4-Playwright-Framework') {
+          sh 'python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt && python -m playwright install --with-deps chromium'
+          sh '. .venv/bin/activate && pytest -m "smoke or regression" -n 4 --junitxml=reports/junit.xml'
+        }
+      }
+    }
+    stage('API tests (Phase 5)') {
+      steps {
+        dir('Phase-5-Playwright-API-Visual-A11y') {
+          sh 'python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt'
+          sh '. .venv/bin/activate && pytest -m api --junitxml=reports/api-junit.xml'
+        }
+      }
+    }
+    stage('AI eval gate (Phase 7)') {
+      steps {
+        dir('Phase-7-AI-Evals') {
+          withCredentials([string(credentialsId: 'anthropic-api-key', variable: 'ANTHROPIC_API_KEY')]) {
+            sh 'python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt'
+            sh '. .venv/bin/activate && pytest && pytest -m eval --junitxml=reports/eval-junit.xml'
+          }
+        }
+      }
+    }
+  }
+  post {
+    always {
+      junit allowEmptyResults: true, testResults: '**/reports/*.xml'
+      archiveArtifacts artifacts: '**/reports/**, **/test-results/**', allowEmptyArchive: true
+    }
+  }
+}

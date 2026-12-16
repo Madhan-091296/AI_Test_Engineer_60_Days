@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="338" viewBox="0 0 900 338" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="336" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">OWASP Top 10 (2021): tester-level checks</text>
+<rect x="24.0" y="66.0" width="156.0" height="114.2" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="102.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🚪</text>
+<text x="102.0" y="127.0" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A01 Access control</text>
+<text x="102.0" y="147.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Change an id in the</text>
+<text x="102.0" y="163.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">URL</text>
+<rect x="198.0" y="66.0" width="156.0" height="114.2" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="276.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔐</text>
+<text x="276.0" y="127.0" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A02 Crypto</text>
+<text x="276.0" y="147.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">HTTPS? data</text>
+<text x="276.0" y="163.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">exposed?</text>
+<rect x="372.0" y="66.0" width="156.0" height="114.2" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">💉</text>
+<text x="450.0" y="127.0" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A03 Injection</text>
+<text x="450.0" y="147.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">' OR '1'='1,</text>
+<text x="450.0" y="163.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">&lt;script&gt;</text>
+<rect x="546.0" y="66.0" width="156.0" height="114.2" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="624.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📐</text>
+<text x="624.0" y="127.0" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A04 Insecure design</text>
+<text x="624.0" y="147.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Unlimited OTP</text>
+<text x="624.0" y="163.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">tries?</text>
+<rect x="720.0" y="66.0" width="156.0" height="114.2" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="798.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⚙️</text>
+<text x="798.0" y="127.0" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A05 Misconfig</text>
+<text x="798.0" y="147.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Stack traces shown?</text>
+<rect x="24.0" y="198.2" width="156.0" height="114.2" rx="14" fill="#D5F5F1" stroke="#0F9C8C" stroke-width="2"/>
+<text x="102.0" y="236.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📦</text>
+<text x="102.0" y="259.2" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A06 Old components</text>
+<text x="102.0" y="279.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Outdated libraries</text>
+<rect x="198.0" y="198.2" width="156.0" height="114.2" rx="14" fill="#FFE1E1" stroke="#DC3B3B" stroke-width="2"/>
+<text x="276.0" y="236.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🪪</text>
+<text x="276.0" y="259.2" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A07 Auth failures</text>
+<text x="276.0" y="279.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Weak passwords, no</text>
+<text x="276.0" y="295.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">lockout</text>
+<rect x="372.0" y="198.2" width="156.0" height="114.2" rx="14" fill="#FFF8C5" stroke="#B59400" stroke-width="2"/>
+<text x="450.0" y="236.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">✍️</text>
+<text x="450.0" y="259.2" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A08 Integrity</text>
+<text x="450.0" y="279.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Unsigned updates</text>
+<rect x="546.0" y="198.2" width="156.0" height="114.2" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="624.0" y="236.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📜</text>
+<text x="624.0" y="259.2" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A09 Logging</text>
+<text x="624.0" y="279.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Failed logins not</text>
+<text x="624.0" y="295.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">logged</text>
+<rect x="720.0" y="198.2" width="156.0" height="114.2" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="798.0" y="236.2" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🌐</text>
+<text x="798.0" y="259.2" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">A10 SSRF</text>
+<text x="798.0" y="279.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Server fetches</text>
+<text x="798.0" y="295.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">internal URLs</text>
+</svg>

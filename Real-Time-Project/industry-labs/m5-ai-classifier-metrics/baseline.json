@@ -1,0 +1,6 @@
+{
+  "_comment": "Per-class F1 of the version in production (v1.0). A new model version must not be worse than this by more than the tolerance.",
+  "model_version": "1.0",
+  "tolerance": 0.03,
+  "f1": {"refund": 0.91, "delivery": 0.96, "payment": 0.92, "account": 1.0, "other": 0.81}
+}

@@ -1,0 +1,9 @@
+{
+  "base_url": "https://www.saucedemo.com",
+  "playground_url": "https://the-internet.herokuapp.com",
+  "timeout_ms": 10000,
+  "users": {
+    "standard": "standard_user",
+    "locked": "locked_out_user"
+  }
+}

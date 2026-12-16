@@ -1,0 +1,21 @@
+Row_ID,First_Name,Last_Name,Postal_Code,Category,Field_Under_Test,What_It_Tests,Expected
+D01,Asha,Rao,560001,Valid,All,Typical Indian name and PIN,Accept
+D02,Mohammed,Iqbal,110025,Valid,All,Common name,Accept
+D03,Anne-Marie,O'Brien,D02 X285,Valid,Names,Hyphen and apostrophe; postal code with space,Accept
+D04,Venkata Satya Narayana,Murthy,500081,Valid,First name,Long multi-word first name,Accept
+D05,Li,Wu,200000,Valid,Names,Two-letter names,Accept
+D06,प्रिया,शर्मा,110001,Valid,Names,Hindi script,Accept
+D07,தமிழ்,செல்வன்,600001,Valid,Names,Tamil script,Accept
+D08,José,Muñoz,28013,Valid,Names,Accented Latin letters,Accept
+D09,Kiran,K,560034,Valid,Last name,Single-letter last name,Accept
+D10,Sam,Lee,SW1A 1AA,Valid,Postal code,UK format,Accept
+D11,,Rao,560001,Invalid,First name,Empty first name,Reject: Error: First Name is required
+D12,Asha,,560001,Invalid,Last name,Empty last name,Reject: Error: Last Name is required
+D13,Asha,Rao,,Invalid,Postal code,Empty postal code,Reject: Error: Postal Code is required
+D14,   ,Rao,560001,Invalid,First name,Spaces only,Reject (confirm message)
+D15,Asha,   ,560001,Invalid,Last name,Spaces only,Reject (confirm message)
+D16,Asha,Rao,   ,Invalid,Postal code,Spaces only,Reject (confirm message)
+E01,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,Rao,560001,Edge,First name,100 characters,Accept or clear error; no layout break
+E02,<script>alert(1)</script>,Rao,560001,Edge,First name,Script text,No script runs
+E03,Asha,Rao,560 001,Edge,Postal code,Space inside postal code,Accept
+E04,😀,Rao,560001,Edge,First name,Emoji,Accept or clear error

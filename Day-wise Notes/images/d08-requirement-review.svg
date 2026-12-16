@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="209" viewBox="0 0 900 209" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="207" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">Requirement review with AI</text>
+<rect x="24.0" y="66.0" width="187.5" height="116.8" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="117.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">📄</text>
+<text x="117.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Requirement</text>
+<text x="117.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">User story or spec</text>
+<line x1="214.5" y1="124.4" x2="233.5" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="242.5,124.4 231.5,130.4 231.5,118.4" fill="#64748B"/>
+<rect x="245.5" y="66.0" width="187.5" height="116.8" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="339.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🤖</text>
+<text x="339.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">AI lists</text>
+<text x="339.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">rules, assumptions,</text>
+<text x="339.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">ambiguities, gaps</text>
+<line x1="436.0" y1="124.4" x2="455.0" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="464.0,124.4 453.0,130.4 453.0,118.4" fill="#64748B"/>
+<rect x="467.0" y="66.0" width="187.5" height="116.8" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="560.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🧑‍🔬</text>
+<text x="560.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">You verify</text>
+<text x="560.8" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">remove invented rules,</text>
+<text x="560.8" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">add product knowledge</text>
+<line x1="657.5" y1="124.4" x2="676.5" y2="124.4" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="685.5,124.4 674.5,130.4 674.5,118.4" fill="#64748B"/>
+<rect x="688.5" y="66.0" width="187.5" height="116.8" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="782.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">❓</text>
+<text x="782.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Question list</text>
+<text x="782.2" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">prioritised, for the</text>
+<text x="782.2" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">product owner</text>
+</svg>

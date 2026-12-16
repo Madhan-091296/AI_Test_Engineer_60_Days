@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="244" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">page.route: you decide what the network answers</text>
+<text x="450.0" y="60" font-size="14" fill="#4B5563" text-anchor="middle">Each matching request goes to your handler, which picks ONE of these</text>
+<rect x="24.0" y="84.0" width="199.5" height="135.5" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="123.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">⛔</text>
+<text x="123.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">route.abort()</text>
+<text x="123.8" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">fail the request: network</text>
+<text x="123.8" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">down, blocked images</text>
+<rect x="241.5" y="84.0" width="199.5" height="135.5" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="341.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎭</text>
+<text x="341.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">route.fulfill()</text>
+<text x="341.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">answer with your own data;</text>
+<text x="341.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">the server is never called</text>
+<rect x="459.0" y="84.0" width="199.5" height="135.5" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="558.8" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">✏️</text>
+<text x="558.8" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">route.fetch() +</text>
+<text x="558.8" y="165.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">fulfill()</text>
+<text x="558.8" y="188.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">get the real answer,</text>
+<text x="558.8" y="204.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">change it, pass it on</text>
+<rect x="676.5" y="84.0" width="199.5" height="135.5" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="776.2" y="122.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">➡️</text>
+<text x="776.2" y="147.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">route.continue_()</text>
+<text x="776.2" y="169.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">send the request on, maybe</text>
+<text x="776.2" y="185.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">with changed headers</text>
+</svg>

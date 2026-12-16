@@ -1,0 +1,4 @@
+case,email,password,message
+wrong_password,asha@shopeasy.test,wrong,Email or password is incorrect.
+unknown_email,nobody@shopeasy.test,Passw0rd!,Email or password is incorrect.
+locked_account,locked@shopeasy.test,Passw0rd!,Your account is locked. Contact support.

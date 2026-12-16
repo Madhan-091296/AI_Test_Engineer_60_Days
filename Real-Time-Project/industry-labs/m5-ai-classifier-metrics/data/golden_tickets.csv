@@ -1,0 +1,61 @@
+id,text,label,language
+1,I want a refund for my broken headphones,refund,en
+2,Please return my money for the cancelled order,refund,en
+3,How do I return a T-shirt that does not fit,refund,en
+4,The refund for order SE-10023 has not reached my bank,refund,en
+5,Can I send back the desk lamp? It is the wrong colour,refund,en
+6,I returned the jacket two weeks ago and still no money,refund,en
+7,Refund status please,refund,en
+8,Item arrived damaged and I want my money back,refund,en
+9,Where is my order? It was supposed to come yesterday,delivery,en
+10,My parcel is late by four days,delivery,en
+11,Track my order SE-10045,delivery,en
+12,The courier marked it delivered but I never got it,delivery,en
+13,When will express delivery reach Pune?,delivery,en
+14,Can you deliver to a different address?,delivery,en
+15,Shipping is taking too long,delivery,en
+16,The delivery person did not call before coming,delivery,en
+17,My UPI payment failed but money was deducted,payment,en
+18,Card payment declined at checkout,payment,en
+19,Can I pay cash on delivery for a Rs 6000 order?,payment,en
+20,I was charged twice for one order,payment,en
+21,Net banking page timed out during payment,payment,en
+22,Which cards do you accept?,payment,en
+23,The payment page keeps loading,payment,en
+24,Money got debited but order not placed,payment,en
+25,My account is locked after wrong passwords,account,en
+26,How do I change my email address?,account,en
+27,I forgot my password,account,en
+28,Please delete my account and data,account,en
+29,I cannot log in on my phone,account,en
+30,How do I update my profile picture?,account,en
+31,Someone else is using my account,account,en
+32,Login says email or password is incorrect,account,en
+33,Do you have this mouse in black?,other,en
+34,Is the Clean Code book the latest edition?,other,en
+35,Great service thank you,other,en
+36,Do you have a store in Chennai?,other,en
+37,What are your customer care hours?,other,en
+38,Will the rain jacket come back in stock?,other,en
+39,Can I get a GST invoice for my company?,other,en
+40,Can I buy a gift card for my sister's birthday?,other,en
+41,mera refund kab aayega,refund,hinglish
+42,product kharab hai paisa wapas chahiye,refund,hinglish
+43,jacket return karna hai size chhota hai,refund,hinglish
+44,paise wapas nahi aaye abhi tak,refund,hinglish
+45,order kab aayega bhai,delivery,hinglish
+46,saman abhi tak nahi mila,delivery,hinglish
+47,delivery boy ne call nahi kiya,delivery,hinglish
+48,mera order track karna hai,delivery,hinglish
+49,payment fail ho gaya par paisa kat gaya,payment,hinglish
+50,UPI se paisa do baar kat gaya,payment,hinglish
+51,card se payment nahi ho raha,payment,hinglish
+52,COD milega kya 6000 ke order pe,payment,hinglish
+53,account lock ho gaya hai,account,hinglish
+54,password bhool gaya,account,hinglish
+55,login nahi ho raha,account,hinglish
+56,email change karna hai,account,hinglish
+57,ye mouse black mein milega kya,other,hinglish
+58,Chennai mein store hai kya,other,hinglish
+59,bahut accha service thanks,other,hinglish
+60,GST bill mil sakta hai kya,other,hinglish

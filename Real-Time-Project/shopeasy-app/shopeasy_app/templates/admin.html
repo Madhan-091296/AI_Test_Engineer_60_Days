@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Admin{% endblock %}{% block page %}admin{% endblock %}
+{% block content %}
+<h1>Admin</h1>
+<p id="admin-message" role="status" data-testid="admin-message"></p>
+<section aria-labelledby="admin-products">
+  <h2 id="admin-products">Products</h2>
+  <button type="button" id="new-product" class="primary">Add product</button>
+  <table data-testid="admin-products-table">
+    <thead><tr><th scope="col">Name</th><th scope="col">Category</th><th scope="col">Price</th><th scope="col">Stock</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+    <tbody id="admin-products-rows"></tbody>
+  </table>
+</section>
+<section aria-labelledby="admin-orders">
+  <h2 id="admin-orders">Orders</h2>
+  <table data-testid="admin-orders-table">
+    <thead><tr><th scope="col">Order</th><th scope="col">Status</th><th scope="col">Total</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+    <tbody id="admin-orders-rows"></tbody>
+  </table>
+</section>
+<dialog id="product-dialog" aria-labelledby="product-dialog-title">
+  <form id="product-form" method="dialog" novalidate>
+    <h2 id="product-dialog-title">Add product</h2>
+    <input type="hidden" id="p-id">
+    <label for="p-name">Name</label><input id="p-name">
+    <label for="p-category">Category</label>
+    <select id="p-category">{% for c in categories %}<option>{{ c }}</option>{% endfor %}</select>
+    <label for="p-price">Price (Rs)</label><input id="p-price" type="number" step="0.01">
+    <label for="p-stock">Stock</label><input id="p-stock" type="number">
+    <label for="p-description">Description</label><textarea id="p-description" rows="2"></textarea>
+    <label class="radio"><input id="p-final-sale" type="checkbox"> Final Sale (no returns)</label>
+    <p id="product-error" class="field-error" role="alert" data-testid="product-error"></p>
+    <div class="dialog-buttons"><button type="button" id="cancel-product">Cancel</button><button type="submit" class="primary">Save product</button></div>
+  </form>
+</dialog>
+{% endblock %}

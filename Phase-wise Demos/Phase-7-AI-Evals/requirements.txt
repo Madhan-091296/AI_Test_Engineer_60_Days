@@ -1,0 +1,8 @@
+anthropic>=0.60
+pydantic>=2.6
+chromadb>=0.5
+pytest>=8.0
+# Day 40: end-to-end evaluation of the chat app through its API and UI
+requests>=2.31
+pytest-playwright>=0.5
+numpy>=1.26

@@ -1,0 +1,68 @@
+{
+  "name": "todomvc",
+  "base_url": "https://demo.playwright.dev/todomvc",
+  "allowed_hosts": [
+    "demo.playwright.dev"
+  ],
+  "login_steps": [],
+  "explore_paths": [
+    "/#/"
+  ],
+  "explore_before_login": false,
+  "setup_steps": [
+    {
+      "action": "fill",
+      "locator": ".new-todo",
+      "value": "Write test plan"
+    },
+    {
+      "action": "press",
+      "locator": ".new-todo",
+      "value": "Enter"
+    }
+  ],
+  "pages": {
+    "/#/": [
+      {
+        "locator": "input[placeholder=\"What needs to be done?\"]",
+        "tag": "input[text]",
+        "label": "What needs to be done?"
+      },
+      {
+        "locator": "#toggle-all",
+        "tag": "input[checkbox]",
+        "label": "on"
+      },
+      {
+        "locator": "[data-testid=\"todo-item\"]",
+        "tag": "li",
+        "label": "Write test plan"
+      },
+      {
+        "locator": "input.toggle",
+        "tag": "input[checkbox]",
+        "label": "Toggle Todo"
+      },
+      {
+        "locator": "[data-testid=\"todo-title\"]",
+        "tag": "label",
+        "label": "Write test plan"
+      },
+      {
+        "locator": "input.edit",
+        "tag": "input[text]",
+        "label": "Edit"
+      },
+      {
+        "locator": "[data-testid=\"todo-count\"]",
+        "tag": "span",
+        "label": "1 item left"
+      },
+      {
+        "locator": "a.selected",
+        "tag": "a",
+        "label": "All"
+      }
+    ]
+  }
+}

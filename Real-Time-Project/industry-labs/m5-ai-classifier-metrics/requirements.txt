@@ -1,0 +1,2 @@
+pytest>=8.0
+# optional, to compare with the hand-written metrics:  pip install scikit-learn

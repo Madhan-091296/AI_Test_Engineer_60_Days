@@ -1,0 +1,11 @@
+anthropic[bedrock]>=0.60      # [bedrock] adds the AWS client (COPILOT_PROVIDER=bedrock)
+pydantic>=2.6
+chromadb>=0.5
+playwright==1.66.0
+pytest>=8.0
+pytest-playwright>=0.5
+streamlit>=1.35
+pandas>=2.2
+openpyxl>=3.1
+mcp[cli]>=2.0
+langgraph>=1.0                 # copilot/frameworks/langgraph_pipeline.py

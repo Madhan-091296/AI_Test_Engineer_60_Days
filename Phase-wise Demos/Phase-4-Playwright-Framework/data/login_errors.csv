@@ -1,0 +1,4 @@
+case,username,password,message
+locked_user,locked_out_user,secret_sauce,"Sorry, this user has been locked out."
+wrong_password,standard_user,wrong_password,Username and password do not match any user in this service
+empty_username,,secret_sauce,Username is required

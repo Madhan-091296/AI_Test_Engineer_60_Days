@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="898" height="244" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="450.0" y="36" font-size="22" font-weight="bold" fill="#1F2937" text-anchor="middle">A test failed: what is it?</text>
+<rect x="24.0" y="66.0" width="143.2" height="154.2" rx="14" fill="#E0ECFF" stroke="#2F6FE4" stroke-width="2"/>
+<text x="95.6" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🔂</text>
+<text x="95.6" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Fails alone,</text>
+<text x="95.6" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">locally?</text>
+<text x="95.6" y="170.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">No → order or</text>
+<text x="95.6" y="186.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">shared data</text>
+<text x="95.6" y="202.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">problem</text>
+<line x1="170.2" y1="143.1" x2="189.2" y2="143.1" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="198.2,143.1 187.2,149.1 187.2,137.1" fill="#64748B"/>
+<rect x="201.2" y="66.0" width="143.2" height="154.2" rx="14" fill="#DCF5E7" stroke="#1E9E5A" stroke-width="2"/>
+<text x="272.8" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🖐️</text>
+<text x="272.8" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Feature broken</text>
+<text x="272.8" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">by hand?</text>
+<text x="272.8" y="170.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Yes → PRODUCT</text>
+<text x="272.8" y="186.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">BUG: report it</text>
+<line x1="347.4" y1="143.1" x2="366.4" y2="143.1" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="375.4,143.1 364.4,149.1 364.4,137.1" fill="#64748B"/>
+<rect x="378.4" y="66.0" width="143.2" height="154.2" rx="14" fill="#FFF1D6" stroke="#E08A00" stroke-width="2"/>
+<text x="450.0" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎨</text>
+<text x="450.0" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">UI changed?</text>
+<text x="450.0" y="151.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Yes → TEST BUG:</text>
+<text x="450.0" y="167.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">update page</text>
+<text x="450.0" y="183.8" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">object</text>
+<line x1="524.6" y1="143.1" x2="543.6" y2="143.1" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="552.6,143.1 541.6,149.1 541.6,137.1" fill="#64748B"/>
+<rect x="555.6" y="66.0" width="143.2" height="154.2" rx="14" fill="#EEE7FF" stroke="#7C4DDB" stroke-width="2"/>
+<text x="627.2" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🌩️</text>
+<text x="627.2" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Environment</text>
+<text x="627.2" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">healthy?</text>
+<text x="627.2" y="170.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">No → ENVIRONMENT</text>
+<text x="627.2" y="186.5" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">problem</text>
+<line x1="701.8" y1="143.1" x2="720.8" y2="143.1" stroke="#64748B" stroke-width="2.5"/>
+<polygon points="729.8,143.1 718.8,149.1 718.8,137.1" fill="#64748B"/>
+<rect x="732.8" y="66.0" width="143.2" height="154.2" rx="14" fill="#FDE4F1" stroke="#D63F8C" stroke-width="2"/>
+<text x="804.4" y="104.0" font-size="24" font-weight="normal" fill="#1F2937" text-anchor="middle">🎲</text>
+<text x="804.4" y="129.0" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Passes and</text>
+<text x="804.4" y="147.8" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">fails</text>
+<text x="804.4" y="166.5" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">randomly?</text>
+<text x="804.4" y="189.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">Yes → FLAKY: find</text>
+<text x="804.4" y="205.2" font-size="12.5" font-weight="normal" fill="#4B5563" text-anchor="middle">the root cause</text>
+</svg>
